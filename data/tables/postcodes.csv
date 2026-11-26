@@ -1,0 +1,695 @@
+postcode,place,postcode_label,short_label,evs,vehicles,ev_share_pct,teslas,evs_jun_2023,charging_sites,fast_sites,evs_per_site,site_class,public_charging
+3000,Melbourne,Melbourne 3000,Melbourne 3000,2428,22331,10.87,705,601,12,0,202.3,3,200 to 499 EVs a site
+3002,East Melbourne,East Melbourne 3002,East Melbourne 3002,288,4562,6.31,72,89,0,0,,5,"No site, 100 or more EVs"
+3003,West Melbourne,West Melbourne 3003,West Melbourne 3003,243,5112,4.75,92,93,2,0,121.5,2,100 to 199 EVs a site
+3004,Melbourne,Melbourne 3004,Melbourne 3004,379,9146,4.14,131,88,0,0,,5,"No site, 100 or more EVs"
+3006,Southbank,Southbank 3006,Southbank 3006,455,12298,3.7,244,134,2,1,227.5,3,200 to 499 EVs a site
+3008,Docklands,Docklands 3008,Docklands 3008,596,10584,5.63,206,148,3,0,198.7,2,100 to 199 EVs a site
+3011,Footscray,Footscray 3011,Footscray 3011,569,16090,3.54,149,131,2,2,284.5,3,200 to 499 EVs a site
+3012,West Footscray,West Footscray 3012,West Footscray 3012,818,22040,3.71,220,155,0,0,,5,"No site, 100 or more EVs"
+3013,Yarraville,Yarraville 3013,Yarraville 3013,492,10636,4.63,156,100,0,0,,5,"No site, 100 or more EVs"
+3015,Newport,Newport 3015,Newport 3015,552,13293,4.15,174,104,0,0,,5,"No site, 100 or more EVs"
+3016,Williamstown,Williamstown 3016,Williamstown 3016,511,13636,3.75,150,130,2,0,255.5,3,200 to 499 EVs a site
+3018,Altona,Altona 3018,Altona 3018,375,11381,3.29,122,104,1,1,375.0,3,200 to 499 EVs a site
+3019,Braybrook,Braybrook 3019,Braybrook 3019,226,7292,3.1,77,33,1,1,226.0,3,200 to 499 EVs a site
+3020,Sunshine West,Sunshine West 3020,Sunshine West 3020,769,37823,2.03,277,809,1,1,769.0,4,500 or more EVs a site
+3021,St Albans,St Albans 3021,St Albans 3021,429,37332,1.15,153,80,1,0,429.0,3,200 to 499 EVs a site
+3022,Ardeer,Ardeer 3022,Ardeer 3022,40,2766,1.45,15,4,0,0,,0,"No site, under 100 EVs"
+3023,Caroline Springs,Caroline Springs 3023,Caroline Spri. 3023,1315,50008,2.63,499,247,2,2,657.5,4,500 or more EVs a site
+3024,Wyndham Vale,Wyndham Vale 3024,Wyndham Vale 3024,974,29842,3.26,414,133,1,1,974.0,4,500 or more EVs a site
+3025,Altona North,Altona North 3025,Altona North 3025,579,15595,3.71,117,73,2,2,289.5,3,200 to 499 EVs a site
+3026,Derrimut,Derrimut 3026,Derrimut 3026,1086,16864,6.44,83,94,2,2,543.0,4,500 or more EVs a site
+3027,Williams Landing,Williams Landing 3027,Williams Land. 3027,416,6548,6.35,234,117,0,0,,5,"No site, 100 or more EVs"
+3028,Altona Meadows,Altona Meadows 3028,Altona Meadows 3028,358,20227,1.77,118,71,2,1,179.0,2,100 to 199 EVs a site
+3029,Tarneit,Tarneit 3029,Tarneit 3029,3733,123854,3.01,1499,669,5,4,746.6,4,500 or more EVs a site
+3030,Werribee,Werribee 3030,Werribee 3030,3690,92234,4.0,1701,719,6,4,615.0,4,500 or more EVs a site
+3031,Kensington,Kensington 3031,Kensington 3031,397,11155,3.56,117,88,2,2,198.5,2,100 to 199 EVs a site
+3032,Ascot Vale,Ascot Vale 3032,Ascot Vale 3032,819,19452,4.21,310,195,2,1,409.5,3,200 to 499 EVs a site
+3033,Keilor East,Keilor East 3033,Keilor East 3033,349,13097,2.66,123,75,0,0,,5,"No site, 100 or more EVs"
+3034,Avondale Heights,Avondale Heights 3034,Avondale Heig. 3034,240,8862,2.71,111,33,0,0,,5,"No site, 100 or more EVs"
+3036,Keilor,Keilor 3036,Keilor 3036,114,5105,2.23,38,21,0,0,,5,"No site, 100 or more EVs"
+3037,Hillside,Hillside 3037,Hillside 3037,768,37493,2.05,257,140,2,1,384.0,3,200 to 499 EVs a site
+3038,Taylors Lakes,Taylors Lakes 3038,Taylors Lakes 3038,414,20791,1.99,156,76,3,3,138.0,2,100 to 199 EVs a site
+3039,Moonee Ponds,Moonee Ponds 3039,Moonee Ponds 3039,518,13985,3.7,178,99,2,2,259.0,3,200 to 499 EVs a site
+3040,Essendon,Essendon 3040,Essendon 3040,667,19355,3.45,261,182,0,0,,5,"No site, 100 or more EVs"
+3041,Strathmore,Strathmore 3041,Strathmore 3041,650,13742,4.73,138,124,1,1,650.0,4,500 or more EVs a site
+3042,Airport West,Airport West 3042,Airport West 3042,408,17362,2.35,133,79,1,1,408.0,3,200 to 499 EVs a site
+3043,Tullamarine,Tullamarine 3043,Tullamarine 3043,598,30473,1.96,116,296,0,0,,5,"No site, 100 or more EVs"
+3044,Pascoe Vale,Pascoe Vale 3044,Pascoe Vale 3044,589,19805,2.97,192,101,0,0,,5,"No site, 100 or more EVs"
+3045,Melbourne Airport,Melbourne Airport 3045,Melbourne Air. 3045,113,4992,2.26,1,14,2,2,56.5,1,Under 100 EVs a site
+3046,Glenroy,Glenroy 3046,Glenroy 3046,542,25350,2.14,156,128,3,2,180.7,2,100 to 199 EVs a site
+3047,Broadmeadows,Broadmeadows 3047,Broadmeadows 3047,156,15414,1.01,38,49,2,2,78.0,1,Under 100 EVs a site
+3048,Meadow Heights,Meadow Heights 3048,Meadow Heights 3048,136,13092,1.04,46,36,0,0,,5,"No site, 100 or more EVs"
+3049,Westmeadows,Westmeadows 3049,Westmeadows 3049,147,8220,1.79,50,31,1,1,147.0,2,100 to 199 EVs a site
+3051,North Melbourne,North Melbourne 3051,North Melbour. 3051,343,9002,3.81,92,117,2,0,171.5,2,100 to 199 EVs a site
+3052,Parkville,Parkville 3052,Parkville 3052,160,2881,5.55,37,45,0,0,,5,"No site, 100 or more EVs"
+3053,Carlton,Carlton 3053,Carlton 3053,175,5989,2.92,66,50,5,1,35.0,1,Under 100 EVs a site
+3054,Carlton North,Carlton North 3054,Carlton North 3054,178,4349,4.09,55,52,0,0,,5,"No site, 100 or more EVs"
+3055,Brunswick West,Brunswick West 3055,Brunswick West 3055,296,8562,3.46,65,53,0,0,,5,"No site, 100 or more EVs"
+3056,Brunswick,Brunswick 3056,Brunswick 3056,662,18036,3.67,167,157,3,2,220.7,3,200 to 499 EVs a site
+3057,Brunswick East,Brunswick East 3057,Brunswick East 3057,301,7737,3.89,83,61,3,0,100.3,2,100 to 199 EVs a site
+3058,Coburg,Coburg 3058,Coburg 3058,886,25544,3.47,204,208,4,2,221.5,3,200 to 499 EVs a site
+3059,Greenvale,Greenvale 3059,Greenvale 3059,550,20430,2.69,214,105,0,0,,5,"No site, 100 or more EVs"
+3060,Fawkner,Fawkner 3060,Fawkner 3060,225,11467,1.96,49,61,2,0,112.5,2,100 to 199 EVs a site
+3061,Campbellfield,Campbellfield 3061,Campbellfield 3061,132,14442,0.91,33,61,1,1,132.0,2,100 to 199 EVs a site
+3062,Somerton,Somerton 3062,Somerton 3062,28,2432,1.15,9,9,0,0,,0,"No site, under 100 EVs"
+3063,Oaklands Junction,Oaklands Junction 3063,Oaklands Junc. 3063,9,680,1.32,2,0,0,0,,0,"No site, under 100 EVs"
+3064,Craigieburn,Craigieburn 3064,Craigieburn 3064,2224,103414,2.15,796,420,6,3,370.7,3,200 to 499 EVs a site
+3065,Fitzroy,Fitzroy 3065,Fitzroy 3065,248,5611,4.42,72,82,1,0,248.0,3,200 to 499 EVs a site
+3066,Collingwood,Collingwood 3066,Collingwood 3066,279,5760,4.84,79,72,0,0,,5,"No site, 100 or more EVs"
+3067,Abbotsford,Abbotsford 3067,Abbotsford 3067,254,5687,4.47,67,57,5,1,50.8,1,Under 100 EVs a site
+3068,Fitzroy North,Fitzroy North 3068,Fitzroy North 3068,667,11421,5.84,140,168,4,2,166.8,2,100 to 199 EVs a site
+3070,Northcote,Northcote 3070,Northcote 3070,787,15394,5.11,207,184,0,0,,5,"No site, 100 or more EVs"
+3071,Thornbury,Thornbury 3071,Thornbury 3071,489,12486,3.92,104,82,3,0,163.0,2,100 to 199 EVs a site
+3072,Preston,Preston 3072,Preston 3072,836,26572,3.15,195,167,3,1,278.7,3,200 to 499 EVs a site
+3073,Reservoir,Reservoir 3073,Reservoir 3073,783,34927,2.24,175,147,2,2,391.5,3,200 to 499 EVs a site
+3074,Thomastown,Thomastown 3074,Thomastown 3074,267,21449,1.24,82,65,0,0,,5,"No site, 100 or more EVs"
+3075,Lalor,Lalor 3075,Lalor 3075,214,16253,1.32,87,49,1,1,214.0,3,200 to 499 EVs a site
+3076,Epping,Epping 3076,Epping 3076,721,29560,2.44,140,301,1,0,721.0,4,500 or more EVs a site
+3078,Fairfield,Fairfield 3078,Fairfield 3078,569,10000,5.69,170,146,2,2,284.5,3,200 to 499 EVs a site
+3079,Ivanhoe,Ivanhoe 3079,Ivanhoe 3079,650,12915,5.03,212,139,0,0,,5,"No site, 100 or more EVs"
+3081,Heidelberg West,Heidelberg West 3081,Heidelberg We. 3081,376,12024,3.13,123,85,0,0,,5,"No site, 100 or more EVs"
+3082,Mill Park,Mill Park 3082,Mill Park 3082,400,21622,1.85,144,72,1,1,400.0,3,200 to 499 EVs a site
+3083,Bundoora,Bundoora 3083,Bundoora 3083,645,24445,2.64,201,128,2,1,322.5,3,200 to 499 EVs a site
+3084,Heidelberg,Heidelberg 3084,Heidelberg 3084,875,19224,4.55,319,173,3,2,291.7,3,200 to 499 EVs a site
+3085,Macleod,Macleod 3085,Macleod 3085,377,9531,3.96,112,66,0,0,,5,"No site, 100 or more EVs"
+3087,Watsonia,Watsonia 3087,Watsonia 3087,161,6301,2.56,49,31,0,0,,5,"No site, 100 or more EVs"
+3088,Greensborough,Greensborough 3088,Greensborough 3088,710,20666,3.44,195,101,0,0,,5,"No site, 100 or more EVs"
+3089,Diamond Creek,Diamond Creek 3089,Diamond Creek 3089,290,10320,2.81,81,51,1,1,290.0,3,200 to 499 EVs a site
+3090,Plenty,Plenty 3090,Plenty 3090,86,2603,3.3,27,18,0,0,,0,"No site, under 100 EVs"
+3091,Yarrambat,Yarrambat 3091,Yarrambat 3091,35,1901,1.84,12,10,0,0,,0,"No site, under 100 EVs"
+3093,Lower Plenty,Lower Plenty 3093,Lower Plenty 3093,138,3250,4.25,56,30,0,0,,5,"No site, 100 or more EVs"
+3094,Montmorency,Montmorency 3094,Montmorency 3094,229,6678,3.43,77,38,0,0,,5,"No site, 100 or more EVs"
+3095,Eltham,Eltham 3095,Eltham 3095,938,22737,4.13,300,182,3,2,312.7,3,200 to 499 EVs a site
+3096,Wattle Glen,Wattle Glen 3096,Wattle Glen 3096,42,1629,2.58,10,8,0,0,,0,"No site, under 100 EVs"
+3097,Kangaroo Ground,Kangaroo Ground 3097,Kangaroo Grou. 3097,59,1539,3.83,21,16,0,0,,0,"No site, under 100 EVs"
+3099,Hurstbridge,Hurstbridge 3099,Hurstbridge 3099,103,4691,2.2,19,29,0,0,,5,"No site, 100 or more EVs"
+3101,Kew,Kew 3101,Kew 3101,1182,17321,6.82,553,347,1,1,1182.0,4,500 or more EVs a site
+3102,Kew East,Kew East 3102,Kew East 3102,313,5095,6.14,121,80,0,0,,5,"No site, 100 or more EVs"
+3103,Balwyn,Balwyn 3103,Balwyn 3103,761,11054,6.88,425,185,1,1,761.0,4,500 or more EVs a site
+3104,Balwyn North,Balwyn North 3104,Balwyn North 3104,1087,15080,7.21,588,251,0,0,,5,"No site, 100 or more EVs"
+3105,Bulleen,Bulleen 3105,Bulleen 3105,369,8408,4.39,182,82,0,0,,5,"No site, 100 or more EVs"
+3106,Templestowe,Templestowe 3106,Templestowe 3106,704,13313,5.29,356,174,1,1,704.0,4,500 or more EVs a site
+3107,Templestowe Lower,Templestowe Lower 3107,Templestowe L. 3107,507,10427,4.86,223,87,0,0,,5,"No site, 100 or more EVs"
+3108,Doncaster,Doncaster 3108,Doncaster 3108,1207,20696,5.83,520,280,1,0,1207.0,4,500 or more EVs a site
+3109,Doncaster East,Doncaster East 3109,Doncaster East 3109,1206,22059,5.47,632,191,1,1,1206.0,4,500 or more EVs a site
+3111,Donvale,Donvale 3111,Donvale 3111,544,10017,5.43,263,115,0,0,,5,"No site, 100 or more EVs"
+3113,Warrandyte,Warrandyte 3113,Warrandyte 3113,345,7298,4.73,95,86,0,0,,5,"No site, 100 or more EVs"
+3114,Park Orchards,Park Orchards 3114,Park Orchards 3114,164,3506,4.68,54,42,0,0,,5,"No site, 100 or more EVs"
+3115,Wonga Park,Wonga Park 3115,Wonga Park 3115,101,3657,2.76,28,16,0,0,,5,"No site, 100 or more EVs"
+3116,Chirnside Park,Chirnside Park 3116,Chirnside Park 3116,234,9562,2.45,88,40,1,1,234.0,3,200 to 499 EVs a site
+3121,Richmond,Richmond 3121,Richmond 3121,1048,24583,4.26,333,441,6,4,174.7,2,100 to 199 EVs a site
+3122,Hawthorn,Hawthorn 3122,Hawthorn 3122,714,14792,4.83,280,206,1,1,714.0,4,500 or more EVs a site
+3123,Hawthorn East,Hawthorn East 3123,Hawthorn East 3123,584,10561,5.53,247,153,4,3,146.0,2,100 to 199 EVs a site
+3124,Camberwell,Camberwell 3124,Camberwell 3124,1126,16107,6.99,517,289,2,2,563.0,4,500 or more EVs a site
+3125,Burwood,Burwood 3125,Burwood 3125,607,11914,5.09,262,136,0,0,,5,"No site, 100 or more EVs"
+3126,Canterbury,Canterbury 3126,Canterbury 3126,388,5669,6.84,214,112,0,0,,5,"No site, 100 or more EVs"
+3127,Surrey Hills,Surrey Hills 3127,Surrey Hills 3127,821,13552,6.06,355,179,0,0,,5,"No site, 100 or more EVs"
+3128,Box Hill,Box Hill 3128,Box Hill 3128,758,15925,4.76,381,162,3,3,252.7,3,200 to 499 EVs a site
+3129,Box Hill North,Box Hill North 3129,Box Hill North 3129,676,12256,5.52,339,122,0,0,,5,"No site, 100 or more EVs"
+3130,Blackburn,Blackburn 3130,Blackburn 3130,1267,24505,5.17,549,250,0,0,,5,"No site, 100 or more EVs"
+3131,Nunawading,Nunawading 3131,Nunawading 3131,1235,18614,6.63,658,235,2,1,617.5,4,500 or more EVs a site
+3132,Mitcham,Mitcham 3132,Mitcham 3132,602,13108,4.59,200,119,0,0,,5,"No site, 100 or more EVs"
+3133,Vermont South,Vermont South 3133,Vermont South 3133,889,17240,5.16,427,147,0,0,,5,"No site, 100 or more EVs"
+3134,Ringwood,Ringwood 3134,Ringwood 3134,1150,28790,3.99,433,193,3,3,383.3,3,200 to 499 EVs a site
+3135,Ringwood East,Ringwood East 3135,Ringwood East 3135,585,14641,4.0,203,95,0,0,,5,"No site, 100 or more EVs"
+3136,Croydon,Croydon 3136,Croydon 3136,1058,35587,2.97,356,171,1,1,1058.0,4,500 or more EVs a site
+3137,Kilsyth,Kilsyth 3137,Kilsyth 3137,236,13327,1.77,76,48,0,0,,5,"No site, 100 or more EVs"
+3138,Mooroolbark,Mooroolbark 3138,Mooroolbark 3138,368,17348,2.12,108,53,0,0,,5,"No site, 100 or more EVs"
+3139,Wandin North,Wandin North 3139,Wandin North 3139,141,14428,0.98,38,30,0,0,,5,"No site, 100 or more EVs"
+3140,Lilydale,Lilydale 3140,Lilydale 3140,468,17510,2.67,103,58,0,0,,5,"No site, 100 or more EVs"
+3141,South Yarra,South Yarra 3141,South Yarra 3141,580,13536,4.28,229,213,1,0,580.0,4,500 or more EVs a site
+3142,Toorak,Toorak 3142,Toorak 3142,547,10172,5.38,226,229,0,0,,5,"No site, 100 or more EVs"
+3143,Armadale,Armadale 3143,Armadale 3143,301,6340,4.75,121,104,1,1,301.0,3,200 to 499 EVs a site
+3144,Malvern,Malvern 3144,Malvern 3144,475,8916,5.33,205,173,1,1,475.0,3,200 to 499 EVs a site
+3145,Malvern East,Malvern East 3145,Malvern East 3145,804,15737,5.11,324,216,6,4,134.0,2,100 to 199 EVs a site
+3146,Glen Iris,Glen Iris 3146,Glen Iris 3146,1094,17559,6.23,468,288,0,0,,5,"No site, 100 or more EVs"
+3147,Ashburton,Ashburton 3147,Ashburton 3147,682,10371,6.58,298,152,4,3,170.5,2,100 to 199 EVs a site
+3148,Chadstone,Chadstone 3148,Chadstone 3148,351,6974,5.03,167,91,0,0,,5,"No site, 100 or more EVs"
+3149,Mount Waverley,Mount Waverley 3149,Mount Waverley 3149,1619,28335,5.71,818,407,1,0,1619.0,4,500 or more EVs a site
+3150,Glen Waverley,Glen Waverley 3150,Glen Waverley 3150,2793,45946,6.08,1356,603,8,3,349.1,3,200 to 499 EVs a site
+3151,Burwood East,Burwood East 3151,Burwood East 3151,396,8972,4.41,209,70,1,1,396.0,3,200 to 499 EVs a site
+3152,Wantirna South,Wantirna South 3152,Wantirna South 3152,1273,26427,4.82,572,240,2,1,636.5,4,500 or more EVs a site
+3153,Bayswater,Bayswater 3153,Bayswater 3153,478,22924,2.09,176,81,3,3,159.3,2,100 to 199 EVs a site
+3154,The Basin,The Basin 3154,The Basin 3154,92,3584,2.57,22,10,1,1,92.0,1,Under 100 EVs a site
+3155,Boronia,Boronia 3155,Boronia 3155,453,18390,2.46,154,88,1,1,453.0,3,200 to 499 EVs a site
+3156,Ferntree Gully,Ferntree Gully 3156,Ferntree Gully 3156,946,32846,2.88,316,155,3,1,315.3,3,200 to 499 EVs a site
+3158,Upwey,Upwey 3158,Upwey 3158,159,5382,2.95,28,22,0,0,,5,"No site, 100 or more EVs"
+3159,Selby,Selby 3159,Selby 3159,68,2335,2.91,21,9,0,0,,0,"No site, under 100 EVs"
+3160,Belgrave,Belgrave 3160,Belgrave 3160,247,7356,3.36,59,53,2,1,123.5,2,100 to 199 EVs a site
+3161,Caulfield North,Caulfield North 3161,Caulfield Nor. 3161,595,10648,5.59,272,171,0,0,,5,"No site, 100 or more EVs"
+3162,Caulfield South,Caulfield South 3162,Caulfield Sou. 3162,776,13192,5.88,301,186,2,0,388.0,3,200 to 499 EVs a site
+3163,Carnegie,Carnegie 3163,Carnegie 3163,870,21185,4.11,314,178,3,1,290.0,3,200 to 499 EVs a site
+3165,Bentleigh East,Bentleigh East 3165,Bentleigh East 3165,970,21409,4.53,492,211,0,0,,5,"No site, 100 or more EVs"
+3166,Oakleigh,Oakleigh 3166,Oakleigh 3166,737,19362,3.81,268,161,1,1,737.0,4,500 or more EVs a site
+3167,Oakleigh South,Oakleigh South 3167,Oakleigh South 3167,327,8594,3.8,153,71,2,2,163.5,2,100 to 199 EVs a site
+3168,Clayton,Clayton 3168,Clayton 3168,621,19008,3.27,219,150,4,0,155.2,2,100 to 199 EVs a site
+3169,Clayton South,Clayton South 3169,Clayton South 3169,413,16217,2.55,180,95,0,0,,5,"No site, 100 or more EVs"
+3170,Mulgrave,Mulgrave 3170,Mulgrave 3170,1540,26048,5.91,316,291,2,0,770.0,4,500 or more EVs a site
+3171,Springvale,Springvale 3171,Springvale 3171,470,17263,2.72,189,118,5,2,94.0,1,Under 100 EVs a site
+3172,Dingley Village,Dingley Village 3172,Dingley Villa. 3172,432,18146,2.38,173,92,0,0,,5,"No site, 100 or more EVs"
+3173,Keysborough,Keysborough 3173,Keysborough 3173,996,27230,3.66,482,216,2,2,498.0,3,200 to 499 EVs a site
+3174,Noble Park,Noble Park 3174,Noble Park 3174,487,29104,1.67,185,79,1,0,487.0,3,200 to 499 EVs a site
+3175,Dandenong,Dandenong 3175,Dandenong 3175,1305,62926,2.07,289,389,7,7,186.4,2,100 to 199 EVs a site
+3177,Doveton,Doveton 3177,Doveton 3177,114,9290,1.23,42,19,0,0,,5,"No site, 100 or more EVs"
+3178,Rowville,Rowville 3178,Rowville 3178,1058,28094,3.77,453,196,2,2,529.0,4,500 or more EVs a site
+3179,Scoresby,Scoresby 3179,Scoresby 3179,243,6708,3.62,88,44,2,2,121.5,2,100 to 199 EVs a site
+3180,Knoxfield,Knoxfield 3180,Knoxfield 3180,252,7870,3.2,88,49,0,0,,5,"No site, 100 or more EVs"
+3181,Prahran,Prahran 3181,Prahran 3181,425,11273,3.77,154,115,1,1,425.0,3,200 to 499 EVs a site
+3182,St Kilda,St Kilda 3182,St Kilda 3182,450,13504,3.33,164,145,1,1,450.0,3,200 to 499 EVs a site
+3183,St Kilda East,St Kilda East 3183,St Kilda East 3183,343,9839,3.49,121,107,0,0,,5,"No site, 100 or more EVs"
+3184,Elwood,Elwood 3184,Elwood 3184,393,9755,4.03,146,104,0,0,,5,"No site, 100 or more EVs"
+3185,Elsternwick,Elsternwick 3185,Elsternwick 3185,543,9758,5.56,166,115,0,0,,5,"No site, 100 or more EVs"
+3186,Brighton,Brighton 3186,Brighton 3186,1082,18838,5.74,413,349,1,1,1082.0,4,500 or more EVs a site
+3187,Brighton East,Brighton East 3187,Brighton East 3187,694,12362,5.61,306,177,2,1,347.0,3,200 to 499 EVs a site
+3188,Hampton,Hampton 3188,Hampton 3188,729,13561,5.38,301,169,0,0,,5,"No site, 100 or more EVs"
+3189,Moorabbin,Moorabbin 3189,Moorabbin 3189,276,9803,2.82,104,76,3,0,92.0,1,Under 100 EVs a site
+3190,Highett,Highett 3190,Highett 3190,342,8993,3.8,120,75,1,0,342.0,3,200 to 499 EVs a site
+3191,Sandringham,Sandringham 3191,Sandringham 3191,421,8293,5.08,136,80,2,1,210.5,3,200 to 499 EVs a site
+3192,Cheltenham,Cheltenham 3192,Cheltenham 3192,688,20017,3.44,240,133,3,2,229.3,3,200 to 499 EVs a site
+3193,Beaumaris,Beaumaris 3193,Beaumaris 3193,795,16016,4.96,281,169,3,0,265.0,3,200 to 499 EVs a site
+3194,Mentone,Mentone 3194,Mentone 3194,358,10888,3.29,117,69,1,1,358.0,3,200 to 499 EVs a site
+3195,Parkdale,Parkdale 3195,Parkdale 3195,1128,32723,3.45,432,246,2,1,564.0,4,500 or more EVs a site
+3196,Chelsea,Chelsea 3196,Chelsea 3196,567,19511,2.91,185,91,1,1,567.0,4,500 or more EVs a site
+3197,Patterson Lakes,Patterson Lakes 3197,Patterson Lak. 3197,252,9565,2.63,92,51,0,0,,5,"No site, 100 or more EVs"
+3198,Seaford,Seaford 3198,Seaford 3198,307,15970,1.92,99,53,0,0,,5,"No site, 100 or more EVs"
+3199,Frankston,Frankston 3199,Frankston 3199,1243,43344,2.87,316,193,4,3,310.8,3,200 to 499 EVs a site
+3200,Frankston North,Frankston North 3200,Frankston Nor. 3200,41,3648,1.12,12,10,0,0,,0,"No site, under 100 EVs"
+3201,Carrum Downs,Carrum Downs 3201,Carrum Downs 3201,338,21620,1.56,97,58,1,1,338.0,3,200 to 499 EVs a site
+3202,Heatherton,Heatherton 3202,Heatherton 3202,101,2624,3.85,29,21,1,0,101.0,2,100 to 199 EVs a site
+3204,Bentleigh,Bentleigh 3204,Bentleigh 3204,1136,22531,5.04,437,205,0,0,,5,"No site, 100 or more EVs"
+3205,South Melbourne,South Melbourne 3205,South Melbour. 3205,984,15879,6.2,310,233,4,1,246.0,3,200 to 499 EVs a site
+3206,Albert Park,Albert Park 3206,Albert Park 3206,326,7000,4.66,125,110,1,0,326.0,3,200 to 499 EVs a site
+3207,Port Melbourne,Port Melbourne 3207,Port Melbourne 3207,1150,23639,4.86,281,262,5,2,230.0,3,200 to 499 EVs a site
+3211,Little River,Little River 3211,Little River 3211,22,1817,1.21,8,3,0,0,,0,"No site, under 100 EVs"
+3212,Lara,Lara 3212,Lara 3212,340,19784,1.72,87,44,0,0,,5,"No site, 100 or more EVs"
+3213,Lovely Banks,Lovely Banks 3213,Lovely Banks 3213,63,4301,1.46,21,20,0,0,,0,"No site, under 100 EVs"
+3214,Corio,Corio 3214,Corio 3214,102,18375,0.56,28,20,2,2,51.0,1,Under 100 EVs a site
+3215,Hamlyn Heights,Hamlyn Heights 3215,Hamlyn Heights 3215,521,23786,2.19,250,73,1,0,521.0,4,500 or more EVs a site
+3216,Highton,Highton 3216,Highton 3216,1209,46990,2.57,342,204,4,4,302.2,3,200 to 499 EVs a site
+3217,Armstrong Creek,Armstrong Creek 3217,Armstrong Cre. 3217,722,25820,2.8,212,85,2,0,361.0,3,200 to 499 EVs a site
+3218,Geelong West,Geelong West 3218,Geelong West 3218,400,11760,3.4,88,57,1,1,400.0,3,200 to 499 EVs a site
+3219,Newcomb,Newcomb 3219,Newcomb 3219,201,16259,1.24,44,34,1,1,201.0,3,200 to 499 EVs a site
+3220,Geelong,Geelong 3220,Geelong 3220,676,19042,3.55,154,220,1,0,676.0,4,500 or more EVs a site
+3221,Gnarwarre,Gnarwarre 3221,Gnarwarre 3221,64,4898,1.31,6,29,0,0,,0,"No site, under 100 EVs"
+3222,Clifton Springs,Clifton Springs 3222,Clifton Sprin. 3222,281,16649,1.69,59,40,2,1,140.5,2,100 to 199 EVs a site
+3223,Portarlington,Portarlington 3223,Portarlington 3223,201,11722,1.71,47,39,0,0,,5,"No site, 100 or more EVs"
+3224,Leopold,Leopold 3224,Leopold 3224,173,14014,1.23,33,26,1,0,173.0,2,100 to 199 EVs a site
+3225,Point Lonsdale,Point Lonsdale 3225,Point Lonsdale 3225,234,5907,3.96,34,44,1,1,234.0,3,200 to 499 EVs a site
+3226,Ocean Grove,Ocean Grove 3226,Ocean Grove 3226,478,15932,3.0,122,102,1,1,478.0,3,200 to 499 EVs a site
+3227,Barwon Heads,Barwon Heads 3227,Barwon Heads 3227,238,5054,4.71,79,51,0,0,,5,"No site, 100 or more EVs"
+3228,Torquay,Torquay 3228,Torquay 3228,782,21933,3.57,241,169,3,3,260.7,3,200 to 499 EVs a site
+3230,Anglesea,Anglesea 3230,Anglesea 3230,129,3448,3.74,18,28,1,0,129.0,2,100 to 199 EVs a site
+3231,Aireys Inlet,Aireys Inlet 3231,Aireys Inlet 3231,104,1907,5.45,27,21,1,1,104.0,2,100 to 199 EVs a site
+3232,Lorne,Lorne 3232,Lorne 3232,30,1593,1.88,9,12,1,1,30.0,1,Under 100 EVs a site
+3233,Apollo Bay,Apollo Bay 3233,Apollo Bay 3233,43,2526,1.7,13,7,2,1,21.5,1,Under 100 EVs a site
+3234,Wye River,Wye River 3234,Wye River 3234,14,271,5.17,5,3,0,0,,0,"No site, under 100 EVs"
+3235,Deans Marsh,Deans Marsh 3235,Deans Marsh 3235,13,634,2.05,4,3,0,0,,0,"No site, under 100 EVs"
+3236,Forrest,Forrest 3236,Forrest 3236,10,326,3.07,1,2,0,0,,0,"No site, under 100 EVs"
+3237,Beech Forest,Beech Forest 3237,Beech Forest 3237,3,405,0.74,0,1,0,0,,0,"No site, under 100 EVs"
+3238,Lavers Hill,Lavers Hill 3238,Lavers Hill 3238,8,375,2.13,6,5,0,0,,0,"No site, under 100 EVs"
+3239,Gellibrand,Gellibrand 3239,Gellibrand 3239,7,738,0.95,2,2,0,0,,0,"No site, under 100 EVs"
+3240,Moriac,Moriac 3240,Moriac 3240,63,2718,2.32,13,11,0,0,,0,"No site, under 100 EVs"
+3241,Winchelsea,Winchelsea 3241,Winchelsea 3241,43,3962,1.09,9,7,2,0,21.5,1,Under 100 EVs a site
+3242,Birregurra,Birregurra 3242,Birregurra 3242,19,1300,1.46,3,4,0,0,,0,"No site, under 100 EVs"
+3243,Barwon Downs,Barwon Downs 3243,Barwon Downs 3243,6,730,0.82,1,3,0,0,,0,"No site, under 100 EVs"
+3249,Irrewarra,Irrewarra 3249,Irrewarra 3249,23,4790,0.48,3,0,0,0,,0,"No site, under 100 EVs"
+3250,Colac,Colac 3250,Colac 3250,87,12907,0.67,18,21,3,3,29.0,1,Under 100 EVs a site
+3251,Beeac,Beeac 3251,Beeac 3251,7,858,0.82,3,0,0,0,,0,"No site, under 100 EVs"
+3254,Cororooke,Cororooke 3254,Cororooke 3254,0,425,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3260,Camperdown,Camperdown 3260,Camperdown 3260,21,6127,0.34,5,7,1,1,21.0,1,Under 100 EVs a site
+3264,Terang,Terang 3264,Terang 3264,5,3042,0.16,2,4,0,0,,0,"No site, under 100 EVs"
+3265,Panmure,Panmure 3265,Panmure 3265,12,4016,0.3,3,3,0,0,,0,"No site, under 100 EVs"
+3266,Cobden,Cobden 3266,Cobden 3266,9,4594,0.2,4,6,0,0,,0,"No site, under 100 EVs"
+3267,Scotts Creek,Scotts Creek 3267,Scotts Creek 3267,3,396,0.76,0,0,0,0,,0,"No site, under 100 EVs"
+3268,Timboon,Timboon 3268,Timboon 3268,23,4174,0.55,4,2,0,0,,0,"No site, under 100 EVs"
+3269,Port Campbell,Port Campbell 3269,Port Campbell 3269,7,958,0.73,2,1,2,1,3.5,1,Under 100 EVs a site
+3270,Peterborough,Peterborough 3270,Peterborough 3270,6,417,1.44,4,2,0,0,,0,"No site, under 100 EVs"
+3271,Darlington,Darlington 3271,Darlington 3271,2,410,0.49,0,0,0,0,,0,"No site, under 100 EVs"
+3272,Mortlake,Mortlake 3272,Mortlake 3272,6,2191,0.27,0,2,0,0,,0,"No site, under 100 EVs"
+3273,Hexham,Hexham 3273,Hexham 3273,1,267,0.37,0,1,0,0,,0,"No site, under 100 EVs"
+3274,Caramut,Caramut 3274,Caramut 3274,1,568,0.18,0,0,0,0,,0,"No site, under 100 EVs"
+3275,Mailors Flat,Mailors Flat 3275,Mailors Flat 3275,1,562,0.18,0,0,0,0,,0,"No site, under 100 EVs"
+3276,Woolsthorpe,Woolsthorpe 3276,Woolsthorpe 3276,3,864,0.35,0,0,0,0,,0,"No site, under 100 EVs"
+3277,Allansford,Allansford 3277,Allansford 3277,17,2628,0.65,5,3,0,0,,0,"No site, under 100 EVs"
+3278,Purnim,Purnim 3278,Purnim 3278,1,492,0.2,0,0,0,0,,0,"No site, under 100 EVs"
+3279,Wangoom,Wangoom 3279,Wangoom 3279,2,501,0.4,0,1,0,0,,0,"No site, under 100 EVs"
+3280,Warrnambool,Warrnambool 3280,Warrnambool 3280,362,33014,1.1,93,90,2,2,181.0,2,100 to 199 EVs a site
+3281,Bushfield,Bushfield 3281,Bushfield 3281,18,2315,0.78,4,3,0,0,,0,"No site, under 100 EVs"
+3282,Koroit,Koroit 3282,Koroit 3282,22,2978,0.74,2,3,0,0,,0,"No site, under 100 EVs"
+3283,Kirkstall,Kirkstall 3283,Kirkstall 3283,13,1948,0.67,3,0,1,1,13.0,1,Under 100 EVs a site
+3284,Port Fairy,Port Fairy 3284,Port Fairy 3284,50,4001,1.25,9,11,2,0,25.0,1,Under 100 EVs a site
+3285,Narrawong,Narrawong 3285,Narrawong 3285,17,1836,0.93,3,4,0,0,,0,"No site, under 100 EVs"
+3286,Macarthur,Macarthur 3286,Macarthur 3286,4,933,0.43,0,1,0,0,,0,"No site, under 100 EVs"
+3287,Hawkesdale,Hawkesdale 3287,Hawkesdale 3287,3,846,0.35,0,1,0,0,,0,"No site, under 100 EVs"
+3289,Penshurst,Penshurst 3289,Penshurst 3289,0,1265,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3292,Nelson,Nelson 3292,Nelson 3292,3,264,1.14,1,1,0,0,,0,"No site, under 100 EVs"
+3293,Glenthompson,Glenthompson 3293,Glenthompson 3293,2,584,0.34,1,0,0,0,,0,"No site, under 100 EVs"
+3294,Dunkeld,Dunkeld 3294,Dunkeld 3294,7,1499,0.47,1,1,1,1,7.0,1,Under 100 EVs a site
+3300,Hamilton,Hamilton 3300,Hamilton 3300,57,11131,0.51,18,13,2,2,28.5,1,Under 100 EVs a site
+3301,Tarrington,Tarrington 3301,Tarrington 3301,5,2047,0.24,1,2,0,0,,0,"No site, under 100 EVs"
+3302,Branxholme,Branxholme 3302,Branxholme 3302,2,612,0.33,1,0,0,0,,0,"No site, under 100 EVs"
+3303,Condah,Condah 3303,Condah 3303,1,484,0.21,0,0,0,0,,0,"No site, under 100 EVs"
+3304,Heywood,Heywood 3304,Heywood 3304,5,3683,0.14,0,1,2,1,2.5,1,Under 100 EVs a site
+3305,Portland,Portland 3305,Portland 3305,66,14282,0.46,14,11,1,1,66.0,1,Under 100 EVs a site
+3309,Digby,Digby 3309,Digby 3309,0,159,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3310,Merino,Merino 3310,Merino 3310,0,404,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3311,Casterton,Casterton 3311,Casterton 3311,5,2015,0.25,1,2,0,0,,0,"No site, under 100 EVs"
+3312,Strathdownie,Strathdownie 3312,Strathdownie 3312,4,1575,0.25,0,1,0,0,,0,"No site, under 100 EVs"
+3314,Cavendish,Cavendish 3314,Cavendish 3314,6,885,0.68,1,5,0,0,,0,"No site, under 100 EVs"
+3315,Coleraine,Coleraine 3315,Coleraine 3315,3,2672,0.11,0,0,0,0,,0,"No site, under 100 EVs"
+3317,Harrow,Harrow 3317,Harrow 3317,0,325,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3318,Edenhope,Edenhope 3318,Edenhope 3318,5,1797,0.28,1,0,1,1,5.0,1,Under 100 EVs a site
+3319,Apsley,Apsley 3319,Apsley 3319,0,638,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3321,Inverleigh,Inverleigh 3321,Inverleigh 3321,31,2294,1.35,5,4,0,0,,0,"No site, under 100 EVs"
+3322,Cressy,Cressy 3322,Cressy 3322,1,374,0.27,0,0,0,0,,0,"No site, under 100 EVs"
+3323,Berrybank,Berrybank 3323,Berrybank 3323,0,247,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3324,Lismore,Lismore 3324,Lismore 3324,3,1011,0.3,0,0,0,0,,0,"No site, under 100 EVs"
+3325,Derrinallum,Derrinallum 3325,Derrinallum 3325,1,943,0.11,0,0,0,0,,0,"No site, under 100 EVs"
+3328,Teesdale,Teesdale 3328,Teesdale 3328,36,2584,1.39,5,2,0,0,,0,"No site, under 100 EVs"
+3329,Shelford,Shelford 3329,Shelford 3329,1,528,0.19,0,0,0,0,,0,"No site, under 100 EVs"
+3330,Rokewood,Rokewood 3330,Rokewood 3330,2,388,0.52,0,0,0,0,,0,"No site, under 100 EVs"
+3331,Bannockburn,Bannockburn 3331,Bannockburn 3331,106,7432,1.43,25,15,1,1,106.0,2,100 to 199 EVs a site
+3332,Lethbridge,Lethbridge 3332,Lethbridge 3332,23,1530,1.5,8,4,0,0,,0,"No site, under 100 EVs"
+3333,Meredith,Meredith 3333,Meredith 3333,13,1218,1.07,2,0,1,1,13.0,1,Under 100 EVs a site
+3334,Elaine,Elaine 3334,Elaine 3334,5,806,0.62,1,1,0,0,,0,"No site, under 100 EVs"
+3335,Thornhill Park,Thornhill Park 3335,Thornhill Park 3335,497,14846,3.35,185,61,0,0,,5,"No site, 100 or more EVs"
+3336,Fraser Rise,Fraser Rise 3336,Fraser Rise 3336,1081,28150,3.84,468,130,0,0,,5,"No site, 100 or more EVs"
+3337,Melton,Melton 3337,Melton 3337,432,33460,1.29,112,74,0,0,,5,"No site, 100 or more EVs"
+3338,Melton South,Melton South 3338,Melton South 3338,793,34135,2.32,254,98,2,1,396.5,3,200 to 499 EVs a site
+3340,Bacchus Marsh,Bacchus Marsh 3340,Bacchus Marsh 3340,413,25994,1.59,127,69,0,0,,5,"No site, 100 or more EVs"
+3341,Greendale,Greendale 3341,Greendale 3341,26,2101,1.24,5,3,0,0,,0,"No site, under 100 EVs"
+3342,Ballan,Ballan 3342,Ballan 3342,60,4724,1.27,17,11,0,0,,0,"No site, under 100 EVs"
+3345,Gordon,Gordon 3345,Gordon 3345,24,1728,1.39,6,3,0,0,,0,"No site, under 100 EVs"
+3350,Alfredton,Alfredton 3350,Alfredton 3350,1155,57841,2.0,326,211,5,3,231.0,3,200 to 499 EVs a site
+3351,Smythes Creek,Smythes Creek 3351,Smythes Creek 3351,120,11676,1.03,32,18,1,0,120.0,2,100 to 199 EVs a site
+3352,Miners Rest,Miners Rest 3352,Miners Rest 3352,259,23719,1.09,65,31,1,1,259.0,3,200 to 499 EVs a site
+3355,Wendouree,Wendouree 3355,Wendouree 3355,198,16142,1.23,25,30,2,1,99.0,1,Under 100 EVs a site
+3356,Sebastopol,Sebastopol 3356,Sebastopol 3356,95,14487,0.66,20,18,1,0,95.0,1,Under 100 EVs a site
+3357,Buninyong,Buninyong 3357,Buninyong 3357,86,3532,2.43,23,13,1,0,86.0,1,Under 100 EVs a site
+3358,Winter Valley,Winter Valley 3358,Winter Valley 3358,72,5338,1.35,21,8,0,0,,0,"No site, under 100 EVs"
+3360,Linton,Linton 3360,Linton 3360,6,1116,0.54,2,2,0,0,,0,"No site, under 100 EVs"
+3361,Skipton,Skipton 3361,Skipton 3361,1,1120,0.09,0,1,0,0,,0,"No site, under 100 EVs"
+3363,Creswick,Creswick 3363,Creswick 3363,50,3791,1.32,9,10,2,1,25.0,1,Under 100 EVs a site
+3364,Smeaton,Smeaton 3364,Smeaton 3364,35,3356,1.04,6,3,0,0,,0,"No site, under 100 EVs"
+3370,Clunes,Clunes 3370,Clunes 3370,41,2238,1.83,6,11,0,0,,0,"No site, under 100 EVs"
+3371,Talbot,Talbot 3371,Talbot 3371,10,1447,0.69,3,2,0,0,,0,"No site, under 100 EVs"
+3373,Beaufort,Beaufort 3373,Beaufort 3373,24,3705,0.65,6,10,1,1,24.0,1,Under 100 EVs a site
+3374,Great Western,Great Western 3374,Great Western 3374,2,609,0.33,1,0,0,0,,0,"No site, under 100 EVs"
+3375,Buangor,Buangor 3375,Buangor 3375,2,448,0.45,0,0,0,0,,0,"No site, under 100 EVs"
+3377,Ararat,Ararat 3377,Ararat 3377,51,9660,0.53,9,13,3,2,17.0,1,Under 100 EVs a site
+3378,Tatyoon,Tatyoon 3378,Tatyoon 3378,0,417,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3379,Willaura,Willaura 3379,Willaura 3379,1,1454,0.07,0,0,0,0,,0,"No site, under 100 EVs"
+3380,Stawell,Stawell 3380,Stawell 3380,25,6601,0.38,5,5,2,2,12.5,1,Under 100 EVs a site
+3381,Halls Gap,Halls Gap 3381,Halls Gap 3381,11,1557,0.71,3,3,2,0,5.5,1,Under 100 EVs a site
+3384,Landsborough,Landsborough 3384,Landsborough 3384,3,1116,0.27,1,0,0,0,,0,"No site, under 100 EVs"
+3385,Glenorchy,Glenorchy 3385,Glenorchy 3385,5,892,0.56,3,4,0,0,,0,"No site, under 100 EVs"
+3387,Marnoo,Marnoo 3387,Marnoo 3387,0,731,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3388,Rupanyup,Rupanyup 3388,Rupanyup 3388,2,1145,0.17,0,1,0,0,,0,"No site, under 100 EVs"
+3390,Murtoa,Murtoa 3390,Murtoa 3390,2,1428,0.14,0,0,0,0,,0,"No site, under 100 EVs"
+3391,Brim,Brim 3391,Brim 3391,0,308,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3392,Minyip,Minyip 3392,Minyip 3392,2,913,0.22,1,3,0,0,,0,"No site, under 100 EVs"
+3393,Warracknabeal,Warracknabeal 3393,Warracknabeal 3393,9,3900,0.23,4,3,1,1,9.0,1,Under 100 EVs a site
+3395,Beulah,Beulah 3395,Beulah 3395,0,961,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3396,Hopetoun,Hopetoun 3396,Hopetoun 3396,3,1244,0.24,2,1,1,1,3.0,1,Under 100 EVs a site
+3400,Horsham,Horsham 3400,Horsham 3400,67,15211,0.44,16,17,2,2,33.5,1,Under 100 EVs a site
+3401,Haven,Haven 3401,Haven 3401,20,7501,0.27,6,9,0,0,,0,"No site, under 100 EVs"
+3407,Balmoral,Balmoral 3407,Balmoral 3407,2,727,0.28,1,1,0,0,,0,"No site, under 100 EVs"
+3409,Natimuk,Natimuk 3409,Natimuk 3409,7,1729,0.4,0,2,0,0,,0,"No site, under 100 EVs"
+3412,Goroke,Goroke 3412,Goroke 3412,2,563,0.36,0,1,0,0,,0,"No site, under 100 EVs"
+3413,Minimay,Minimay 3413,Minimay 3413,0,441,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3414,Dimboola,Dimboola 3414,Dimboola 3414,3,2254,0.13,0,1,1,0,3.0,1,Under 100 EVs a site
+3415,Miram,Miram 3415,Miram 3415,0,96,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3418,Nhill,Nhill 3418,Nhill 3418,7,4364,0.16,2,2,2,1,3.5,1,Under 100 EVs a site
+3419,Kaniva,Kaniva 3419,Kaniva 3419,2,1347,0.15,0,0,2,2,1.0,1,Under 100 EVs a site
+3420,Serviceton,Serviceton 3420,Serviceton 3420,1,616,0.16,0,0,0,0,,0,"No site, under 100 EVs"
+3423,Jeparit,Jeparit 3423,Jeparit 3423,2,635,0.31,0,1,1,0,2.0,1,Under 100 EVs a site
+3424,Rainbow,Rainbow 3424,Rainbow 3424,1,1442,0.07,0,0,0,0,,0,"No site, under 100 EVs"
+3427,Diggers Rest,Diggers Rest 3427,Diggers Rest 3427,160,6413,2.49,56,30,0,0,,5,"No site, 100 or more EVs"
+3428,Bulla,Bulla 3428,Bulla 3428,11,908,1.21,4,0,0,0,,0,"No site, under 100 EVs"
+3429,Sunbury,Sunbury 3429,Sunbury 3429,883,36145,2.44,244,104,3,1,294.3,3,200 to 499 EVs a site
+3430,Clarkefield,Clarkefield 3430,Clarkefield 3430,4,432,0.93,1,1,0,0,,0,"No site, under 100 EVs"
+3431,Riddells Creek,Riddells Creek 3431,Riddells Creek 3431,92,4537,2.03,18,16,0,0,,0,"No site, under 100 EVs"
+3432,Bolinda,Bolinda 3432,Bolinda 3432,1,262,0.38,0,0,0,0,,0,"No site, under 100 EVs"
+3433,Monegeetta,Monegeetta 3433,Monegeetta 3433,7,322,2.17,3,1,0,0,,0,"No site, under 100 EVs"
+3434,Romsey,Romsey 3434,Romsey 3434,96,6365,1.51,22,14,1,1,96.0,1,Under 100 EVs a site
+3435,Lancefield,Lancefield 3435,Lancefield 3435,59,3878,1.52,24,15,1,1,59.0,1,Under 100 EVs a site
+3437,Gisborne,Gisborne 3437,Gisborne 3437,375,11958,3.14,106,52,0,0,,5,"No site, 100 or more EVs"
+3438,New Gisborne,New Gisborne 3438,New Gisborne 3438,78,2878,2.71,21,5,0,0,,0,"No site, under 100 EVs"
+3440,Macedon,Macedon 3440,Macedon 3440,83,1978,4.2,24,11,1,1,83.0,1,Under 100 EVs a site
+3441,Mount Macedon,Mount Macedon 3441,Mount Macedon 3441,68,1368,4.97,21,15,0,0,,0,"No site, under 100 EVs"
+3442,Woodend,Woodend 3442,Woodend 3442,324,8526,3.8,74,58,1,1,324.0,3,200 to 499 EVs a site
+3444,Kyneton,Kyneton 3444,Kyneton 3444,254,11217,2.26,48,54,2,2,127.0,2,100 to 199 EVs a site
+3446,Malmsbury,Malmsbury 3446,Malmsbury 3446,31,1313,2.36,2,3,0,0,,0,"No site, under 100 EVs"
+3447,Taradale,Taradale 3447,Taradale 3447,13,612,2.12,3,2,0,0,,0,"No site, under 100 EVs"
+3448,Elphinstone,Elphinstone 3448,Elphinstone 3448,29,1343,2.16,4,3,0,0,,0,"No site, under 100 EVs"
+3450,Castlemaine,Castlemaine 3450,Castlemaine 3450,214,6631,3.23,42,53,2,1,107.0,2,100 to 199 EVs a site
+3451,Campbells Creek,Campbells Creek 3451,Campbells Cre. 3451,160,6294,2.54,33,32,0,0,,5,"No site, 100 or more EVs"
+3453,Harcourt,Harcourt 3453,Harcourt 3453,27,2238,1.21,7,8,1,1,27.0,1,Under 100 EVs a site
+3458,Trentham,Trentham 3458,Trentham 3458,83,2954,2.81,18,17,1,1,83.0,1,Under 100 EVs a site
+3460,Daylesford,Daylesford 3460,Daylesford 3460,63,3043,2.07,16,24,3,1,21.0,1,Under 100 EVs a site
+3461,Hepburn,Hepburn 3461,Hepburn 3461,134,5532,2.42,30,34,1,1,134.0,2,100 to 199 EVs a site
+3462,Newstead,Newstead 3462,Newstead 3462,29,1527,1.9,5,6,0,0,,0,"No site, under 100 EVs"
+3463,Maldon,Maldon 3463,Maldon 3463,53,3311,1.6,15,16,0,0,,0,"No site, under 100 EVs"
+3464,Carisbrook,Carisbrook 3464,Carisbrook 3464,7,1425,0.49,3,2,0,0,,0,"No site, under 100 EVs"
+3465,Maryborough,Maryborough 3465,Maryborough 3465,55,12176,0.45,11,14,1,1,55.0,1,Under 100 EVs a site
+3467,Avoca,Avoca 3467,Avoca 3467,5,1838,0.27,1,0,1,1,5.0,1,Under 100 EVs a site
+3468,Amphitheatre,Amphitheatre 3468,Amphitheatre 3468,3,443,0.68,3,0,1,1,3.0,1,Under 100 EVs a site
+3469,Elmhurst,Elmhurst 3469,Elmhurst 3469,3,408,0.74,0,0,0,0,,0,"No site, under 100 EVs"
+3472,Dunolly,Dunolly 3472,Dunolly 3472,6,2279,0.26,0,2,0,0,,0,"No site, under 100 EVs"
+3475,Bealiba,Bealiba 3475,Bealiba 3475,1,725,0.14,0,1,0,0,,0,"No site, under 100 EVs"
+3477,Redbank,Redbank 3477,Redbank 3477,5,1574,0.32,2,2,0,0,,0,"No site, under 100 EVs"
+3478,St Arnaud,St Arnaud 3478,St Arnaud 3478,8,3245,0.25,2,2,1,1,8.0,1,Under 100 EVs a site
+3480,Donald,Donald 3480,Donald 3480,8,2867,0.28,0,0,1,1,8.0,1,Under 100 EVs a site
+3482,Watchem,Watchem 3482,Watchem 3482,0,285,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3483,Birchip,Birchip 3483,Birchip 3483,4,1680,0.24,3,1,0,0,,0,"No site, under 100 EVs"
+3485,Woomelang,Woomelang 3485,Woomelang 3485,0,581,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3487,Lascelles,Lascelles 3487,Lascelles 3487,0,170,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3488,Speed,Speed 3488,Speed 3488,1,276,0.36,0,0,0,0,,0,"No site, under 100 EVs"
+3489,Tempy,Tempy 3489,Tempy 3489,0,118,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3490,Ouyen,Ouyen 3490,Ouyen 3490,2,1951,0.1,0,0,2,2,1.0,1,Under 100 EVs a site
+3491,Patchewollock,Patchewollock 3491,Patchewollock 3491,0,297,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3494,Colignan,Colignan 3494,Colignan 3494,2,1616,0.12,1,1,0,0,,0,"No site, under 100 EVs"
+3496,Red Cliffs,Red Cliffs 3496,Red Cliffs 3496,17,7654,0.22,4,0,0,0,,0,"No site, under 100 EVs"
+3498,Irymple,Irymple 3498,Irymple 3498,24,7354,0.33,7,5,0,0,,0,"No site, under 100 EVs"
+3500,Mildura,Mildura 3500,Mildura 3500,189,33374,0.57,61,48,3,3,63.0,1,Under 100 EVs a site
+3501,Nichols Point,Nichols Point 3501,Nichols Point 3501,18,3493,0.52,5,2,0,0,,0,"No site, under 100 EVs"
+3505,Merbein,Merbein 3505,Merbein 3505,10,5817,0.17,2,7,0,0,,0,"No site, under 100 EVs"
+3506,Cowangie,Cowangie 3506,Cowangie 3506,0,45,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3507,Walpeup,Walpeup 3507,Walpeup 3507,0,233,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3509,Underbool,Underbool 3509,Underbool 3509,0,449,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3512,Murrayville,Murrayville 3512,Murrayville 3512,0,695,0.0,0,0,2,2,0.0,1,Under 100 EVs a site
+3515,Marong,Marong 3515,Marong 3515,27,2902,0.93,7,5,1,1,27.0,1,Under 100 EVs a site
+3516,Bridgewater On Loddon,Bridgewater On Loddon 3516,Bridgewater O. 3516,7,1226,0.57,1,0,0,0,,0,"No site, under 100 EVs"
+3517,Inglewood,Inglewood 3517,Inglewood 3517,8,2189,0.37,0,4,1,1,8.0,1,Under 100 EVs a site
+3518,Wedderburn,Wedderburn 3518,Wedderburn 3518,5,2215,0.23,0,0,1,1,5.0,1,Under 100 EVs a site
+3520,Korong Vale,Korong Vale 3520,Korong Vale 3520,1,311,0.32,0,1,0,0,,0,"No site, under 100 EVs"
+3521,Pyalong,Pyalong 3521,Pyalong 3521,11,944,1.17,2,3,0,0,,0,"No site, under 100 EVs"
+3522,Tooborac,Tooborac 3522,Tooborac 3522,4,473,0.85,2,2,0,0,,0,"No site, under 100 EVs"
+3523,Heathcote,Heathcote 3523,Heathcote 3523,64,5241,1.22,8,11,1,1,64.0,1,Under 100 EVs a site
+3525,Charlton,Charlton 3525,Charlton 3525,1,1978,0.05,0,0,0,0,,0,"No site, under 100 EVs"
+3527,Wycheproof,Wycheproof 3527,Wycheproof 3527,3,1354,0.22,1,1,2,1,1.5,1,Under 100 EVs a site
+3529,Nullawil,Nullawil 3529,Nullawil 3529,0,275,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3530,Culgoa,Culgoa 3530,Culgoa 3530,0,255,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3531,Berriwillock,Berriwillock 3531,Berriwillock 3531,1,442,0.23,0,0,0,0,,0,"No site, under 100 EVs"
+3533,Sea Lake,Sea Lake 3533,Sea Lake 3533,4,1240,0.32,0,1,3,1,1.3,1,Under 100 EVs a site
+3537,Boort,Boort 3537,Boort 3537,1,1621,0.06,0,0,0,0,,0,"No site, under 100 EVs"
+3540,Quambatook,Quambatook 3540,Quambatook 3540,0,537,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3542,Lalbert,Lalbert 3542,Lalbert 3542,0,364,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3544,Ultima,Ultima 3544,Ultima 3544,0,539,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3546,Manangatang,Manangatang 3546,Manangatang 3546,0,886,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3549,Robinvale,Robinvale 3549,Robinvale 3549,3,5942,0.05,1,1,1,1,3.0,1,Under 100 EVs a site
+3550,Bendigo,Bendigo 3550,Bendigo 3550,561,38237,1.47,157,113,4,4,140.2,2,100 to 199 EVs a site
+3551,Strathfieldsaye,Strathfieldsaye 3551,Strathfieldsa. 3551,503,38258,1.31,134,87,1,0,503.0,4,500 or more EVs a site
+3555,Kangaroo Flat,Kangaroo Flat 3555,Kangaroo Flat 3555,165,18553,0.89,40,43,0,0,,5,"No site, 100 or more EVs"
+3556,Eaglehawk,Eaglehawk 3556,Eaglehawk 3556,81,13117,0.62,24,14,0,0,,0,"No site, under 100 EVs"
+3557,Goornong,Goornong 3557,Goornong 3557,3,1348,0.22,2,1,0,0,,0,"No site, under 100 EVs"
+3558,Elmore,Elmore 3558,Elmore 3558,3,1717,0.17,0,2,0,0,,0,"No site, under 100 EVs"
+3559,Colbinabbin,Colbinabbin 3559,Colbinabbin 3559,3,984,0.3,3,1,0,0,,0,"No site, under 100 EVs"
+3561,Rochester,Rochester 3561,Rochester 3561,28,6176,0.45,1,5,0,0,,0,"No site, under 100 EVs"
+3562,Torrumbarry,Torrumbarry 3562,Torrumbarry 3562,4,489,0.82,1,1,0,0,,0,"No site, under 100 EVs"
+3563,Lockington,Lockington 3563,Lockington 3563,4,1115,0.36,1,2,0,0,,0,"No site, under 100 EVs"
+3564,Echuca,Echuca 3564,Echuca 3564,92,21667,0.42,23,23,1,0,92.0,1,Under 100 EVs a site
+3565,Kotta,Kotta 3565,Kotta 3565,0,120,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3566,Gunbower,Gunbower 3566,Gunbower 3566,0,784,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3567,Leitchville,Leitchville 3567,Leitchville 3567,0,1079,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3568,Cohuna,Cohuna 3568,Cohuna 3568,8,4342,0.18,1,1,1,0,8.0,1,Under 100 EVs a site
+3570,Raywood,Raywood 3570,Raywood 3570,4,1177,0.34,0,0,0,0,,0,"No site, under 100 EVs"
+3571,Dingee,Dingee 3571,Dingee 3571,1,606,0.17,1,0,0,0,,0,"No site, under 100 EVs"
+3572,Tennyson,Tennyson 3572,Tennyson 3572,0,377,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3573,Calivil,Calivil 3573,Calivil 3573,1,730,0.14,0,0,0,0,,0,"No site, under 100 EVs"
+3575,Pyramid Hill,Pyramid Hill 3575,Pyramid Hill 3575,2,1323,0.15,0,1,0,0,,0,"No site, under 100 EVs"
+3576,Durham Ox,Durham Ox 3576,Durham Ox 3576,1,125,0.8,0,0,0,0,,0,"No site, under 100 EVs"
+3579,Kerang,Kerang 3579,Kerang 3579,18,7060,0.25,4,7,2,2,9.0,1,Under 100 EVs a site
+3580,Koondrook,Koondrook 3580,Koondrook 3580,2,1529,0.13,1,0,0,0,,0,"No site, under 100 EVs"
+3581,Lake Charm,Lake Charm 3581,Lake Charm 3581,1,318,0.31,0,0,0,0,,0,"No site, under 100 EVs"
+3583,Tresco,Tresco 3583,Tresco 3583,0,277,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3584,Lake Boga,Lake Boga 3584,Lake Boga 3584,2,1415,0.14,1,1,0,0,,0,"No site, under 100 EVs"
+3585,Swan Hill,Swan Hill 3585,Swan Hill 3585,35,13144,0.27,9,8,1,1,35.0,1,Under 100 EVs a site
+3586,Tyntynder,Tyntynder 3586,Tyntynder 3586,1,1109,0.09,0,0,0,0,,0,"No site, under 100 EVs"
+3588,Woorinen South,Woorinen South 3588,Woorinen South 3588,0,400,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3589,Woorinen,Woorinen 3589,Woorinen 3589,2,683,0.29,0,0,0,0,,0,"No site, under 100 EVs"
+3590,Beverford,Beverford 3590,Beverford 3590,0,448,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3591,Vinifera,Vinifera 3591,Vinifera 3591,0,286,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3594,Nyah,Nyah 3594,Nyah 3594,0,810,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3595,Nyah West,Nyah West 3595,Nyah West 3595,1,765,0.13,1,1,0,0,,0,"No site, under 100 EVs"
+3596,Wood Wood,Wood Wood 3596,Wood Wood 3596,0,215,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3597,Piangil,Piangil 3597,Piangil 3597,0,1056,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3599,Boundary Bend,Boundary Bend 3599,Boundary Bend 3599,0,330,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3607,Tabilk,Tabilk 3607,Tabilk 3607,2,231,0.87,0,0,0,0,,0,"No site, under 100 EVs"
+3608,Nagambie,Nagambie 3608,Nagambie 3608,27,4033,0.67,3,7,2,1,13.5,1,Under 100 EVs a site
+3610,Murchison,Murchison 3610,Murchison 3610,10,2018,0.5,1,0,0,0,,0,"No site, under 100 EVs"
+3612,Rushworth,Rushworth 3612,Rushworth 3612,9,2429,0.37,3,4,0,0,,0,"No site, under 100 EVs"
+3614,Toolamba,Toolamba 3614,Toolamba 3614,7,1101,0.64,2,1,0,0,,0,"No site, under 100 EVs"
+3616,Tatura,Tatura 3616,Tatura 3616,44,6624,0.66,13,9,1,1,44.0,1,Under 100 EVs a site
+3617,Byrneside,Byrneside 3617,Byrneside 3617,1,279,0.36,0,0,0,0,,0,"No site, under 100 EVs"
+3618,Merrigum,Merrigum 3618,Merrigum 3618,3,869,0.35,1,2,0,0,,0,"No site, under 100 EVs"
+3620,Kyabram,Kyabram 3620,Kyabram 3620,44,9272,0.47,9,7,0,0,,0,"No site, under 100 EVs"
+3621,Tongala,Tongala 3621,Tongala 3621,4,2936,0.14,1,0,0,0,,0,"No site, under 100 EVs"
+3622,Koyuga,Koyuga 3622,Koyuga 3622,2,738,0.27,0,1,0,0,,0,"No site, under 100 EVs"
+3623,Stanhope,Stanhope 3623,Stanhope 3623,3,1196,0.25,0,1,0,0,,0,"No site, under 100 EVs"
+3624,Girgarre,Girgarre 3624,Girgarre 3624,1,736,0.14,0,0,1,0,1.0,1,Under 100 EVs a site
+3629,Mooroopna,Mooroopna 3629,Mooroopna 3629,48,9533,0.5,13,8,1,1,48.0,1,Under 100 EVs a site
+3630,Shepparton,Shepparton 3630,Shepparton 3630,214,32443,0.66,59,65,3,3,71.3,1,Under 100 EVs a site
+3631,Kialla,Kialla 3631,Kialla 3631,143,16973,0.84,51,32,0,0,,5,"No site, 100 or more EVs"
+3633,Congupna,Congupna 3633,Congupna 3633,8,784,1.02,3,1,0,0,,0,"No site, under 100 EVs"
+3634,Tallygaroopna,Tallygaroopna 3634,Tallygaroopna 3634,13,2612,0.5,3,4,0,0,,0,"No site, under 100 EVs"
+3635,Wunghnu,Wunghnu 3635,Wunghnu 3635,2,808,0.25,2,0,0,0,,0,"No site, under 100 EVs"
+3636,Numurkah,Numurkah 3636,Numurkah 3636,18,6371,0.28,4,8,0,0,,0,"No site, under 100 EVs"
+3637,Waaia,Waaia 3637,Waaia 3637,3,884,0.34,0,1,0,0,,0,"No site, under 100 EVs"
+3638,Nathalia,Nathalia 3638,Nathalia 3638,13,2873,0.45,1,7,0,0,,0,"No site, under 100 EVs"
+3639,Barmah,Barmah 3639,Barmah 3639,0,969,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3640,Katunga,Katunga 3640,Katunga 3640,5,1620,0.31,1,1,0,0,,0,"No site, under 100 EVs"
+3641,Strathmerton,Strathmerton 3641,Strathmerton 3641,3,1744,0.17,0,0,0,0,,0,"No site, under 100 EVs"
+3644,Cobram,Cobram 3644,Cobram 3644,44,10787,0.41,7,8,2,2,22.0,1,Under 100 EVs a site
+3646,Dookie,Dookie 3646,Dookie 3646,4,951,0.42,1,0,0,0,,0,"No site, under 100 EVs"
+3647,Dookie College,Dookie College 3647,Dookie College 3647,0,31,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3649,Katamatite,Katamatite 3649,Katamatite 3649,3,690,0.43,1,2,0,0,,0,"No site, under 100 EVs"
+3658,Broadford,Broadford 3658,Broadford 3658,60,7235,0.83,16,10,1,1,60.0,1,Under 100 EVs a site
+3659,Tallarook,Tallarook 3659,Tallarook 3659,20,1080,1.85,11,11,0,0,,0,"No site, under 100 EVs"
+3660,Seymour,Seymour 3660,Seymour 3660,62,8898,0.7,12,9,1,1,62.0,1,Under 100 EVs a site
+3662,Puckapunyal,Puckapunyal 3662,Puckapunyal 3662,6,595,1.01,1,0,0,0,,0,"No site, under 100 EVs"
+3663,Mangalore,Mangalore 3663,Mangalore 3663,2,394,0.51,0,0,0,0,,0,"No site, under 100 EVs"
+3664,Avenel,Avenel 3664,Avenel 3664,19,1435,1.32,7,6,1,1,19.0,1,Under 100 EVs a site
+3665,Longwood,Longwood 3665,Longwood 3665,7,673,1.04,1,4,0,0,,0,"No site, under 100 EVs"
+3666,Euroa,Euroa 3666,Euroa 3666,63,6415,0.98,19,20,2,2,31.5,1,Under 100 EVs a site
+3669,Violet Town,Violet Town 3669,Violet Town 3669,19,1962,0.97,5,3,0,0,,0,"No site, under 100 EVs"
+3670,Baddaginnie,Baddaginnie 3670,Baddaginnie 3670,4,892,0.45,0,0,0,0,,0,"No site, under 100 EVs"
+3672,Benalla,Benalla 3672,Benalla 3672,77,11896,0.65,14,25,1,1,77.0,1,Under 100 EVs a site
+3673,Tatong,Tatong 3673,Tatong 3673,21,2700,0.78,4,6,0,0,,0,"No site, under 100 EVs"
+3675,Glenrowan,Glenrowan 3675,Glenrowan 3675,18,2535,0.71,3,5,0,0,,0,"No site, under 100 EVs"
+3677,Wangaratta,Wangaratta 3677,Wangaratta 3677,144,18948,0.76,30,27,3,3,48.0,1,Under 100 EVs a site
+3678,Waldara,Waldara 3678,Waldara 3678,84,9354,0.9,23,18,3,3,28.0,1,Under 100 EVs a site
+3682,Springhurst,Springhurst 3682,Springhurst 3682,3,1110,0.27,1,0,0,0,,0,"No site, under 100 EVs"
+3683,Chiltern,Chiltern 3683,Chiltern 3683,17,2159,0.79,2,2,1,1,17.0,1,Under 100 EVs a site
+3685,Rutherglen,Rutherglen 3685,Rutherglen 3685,39,4103,0.95,11,11,1,1,39.0,1,Under 100 EVs a site
+3687,Wahgunyah,Wahgunyah 3687,Wahgunyah 3687,7,1302,0.54,4,2,0,0,,0,"No site, under 100 EVs"
+3688,Barnawartha,Barnawartha 3688,Barnawartha 3688,16,2045,0.78,2,6,0,0,,0,"No site, under 100 EVs"
+3690,Wodonga,Wodonga 3690,Wodonga 3690,362,37455,0.97,87,69,2,2,181.0,2,100 to 199 EVs a site
+3691,Baranduda,Baranduda 3691,Baranduda 3691,166,16326,1.02,42,33,2,2,83.0,1,Under 100 EVs a site
+3695,Huon,Huon 3695,Huon 3695,1,769,0.13,0,0,0,0,,0,"No site, under 100 EVs"
+3697,Tawonga,Tawonga 3697,Tawonga 3697,19,682,2.79,5,1,0,0,,0,"No site, under 100 EVs"
+3698,Tawonga South,Tawonga South 3698,Tawonga South 3698,29,1069,2.71,11,6,0,0,,0,"No site, under 100 EVs"
+3699,Mount Beauty,Mount Beauty 3699,Mount Beauty 3699,17,1297,1.31,6,4,1,0,17.0,1,Under 100 EVs a site
+3700,Tallangatta,Tallangatta 3700,Tallangatta 3700,5,1971,0.25,1,1,0,0,,0,"No site, under 100 EVs"
+3701,Mitta Mitta,Mitta Mitta 3701,Mitta Mitta 3701,9,1800,0.5,1,3,0,0,,0,"No site, under 100 EVs"
+3704,Koetong,Koetong 3704,Koetong 3704,1,42,2.38,0,0,0,0,,0,"No site, under 100 EVs"
+3705,Cudgewa,Cudgewa 3705,Cudgewa 3705,1,583,0.17,0,0,0,0,,0,"No site, under 100 EVs"
+3707,Corryong,Corryong 3707,Corryong 3707,3,2484,0.12,1,2,1,1,3.0,1,Under 100 EVs a site
+3708,Tintaldra,Tintaldra 3708,Tintaldra 3708,0,142,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3709,Walwa,Walwa 3709,Walwa 3709,0,653,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3711,Buxton,Buxton 3711,Buxton 3711,10,823,1.22,2,5,0,0,,0,"No site, under 100 EVs"
+3712,Thornton,Thornton 3712,Thornton 3712,1,519,0.19,0,0,0,0,,0,"No site, under 100 EVs"
+3713,Eildon,Eildon 3713,Eildon 3713,15,1434,1.05,1,1,0,0,,0,"No site, under 100 EVs"
+3714,Alexandra,Alexandra 3714,Alexandra 3714,25,5182,0.48,9,7,1,1,25.0,1,Under 100 EVs a site
+3715,Merton,Merton 3715,Merton 3715,7,676,1.04,5,2,0,0,,0,"No site, under 100 EVs"
+3717,Yea,Yea 3717,Yea 3717,38,4684,0.81,8,5,1,1,38.0,1,Under 100 EVs a site
+3718,Molesworth,Molesworth 3718,Molesworth 3718,1,207,0.48,0,0,0,0,,0,"No site, under 100 EVs"
+3719,Yarck,Yarck 3719,Yarck 3719,6,949,0.63,2,2,2,0,3.0,1,Under 100 EVs a site
+3720,Bonnie Doon,Bonnie Doon 3720,Bonnie Doon 3720,12,1356,0.88,3,2,0,0,,0,"No site, under 100 EVs"
+3722,Mansfield,Mansfield 3722,Mansfield 3722,63,7359,0.86,19,12,3,2,21.0,1,Under 100 EVs a site
+3723,Mount Buller,Mount Buller 3723,Mount Buller 3723,46,4819,0.95,8,13,2,1,23.0,1,Under 100 EVs a site
+3725,Goorambat,Goorambat 3725,Goorambat 3725,6,1001,0.6,2,1,0,0,,0,"No site, under 100 EVs"
+3726,Devenish,Devenish 3726,Devenish 3726,4,703,0.57,1,1,0,0,,0,"No site, under 100 EVs"
+3727,St James,St James 3727,St James 3727,0,678,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3728,Tungamah,Tungamah 3728,Tungamah 3728,1,1092,0.09,0,0,0,0,,0,"No site, under 100 EVs"
+3730,Yarrawonga,Yarrawonga 3730,Yarrawonga 3730,74,11919,0.62,29,19,1,1,74.0,1,Under 100 EVs a site
+3732,Moyhu,Moyhu 3732,Moyhu 3732,2,870,0.23,0,1,0,0,,0,"No site, under 100 EVs"
+3733,Whitfield,Whitfield 3733,Whitfield 3733,0,394,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3735,Whorouly,Whorouly 3735,Whorouly 3735,1,1092,0.09,1,2,0,0,,0,"No site, under 100 EVs"
+3737,Myrtleford,Myrtleford 3737,Myrtleford 3737,34,5581,0.61,11,8,0,0,,0,"No site, under 100 EVs"
+3738,Ovens,Ovens 3738,Ovens 3738,3,272,1.1,0,1,1,1,3.0,1,Under 100 EVs a site
+3739,Eurobin,Eurobin 3739,Eurobin 3739,5,308,1.62,2,3,0,0,,0,"No site, under 100 EVs"
+3740,Porepunkah,Porepunkah 3740,Porepunkah 3740,23,1465,1.57,6,7,0,0,,0,"No site, under 100 EVs"
+3741,Bright,Bright 3741,Bright 3741,77,3826,2.01,25,21,2,2,38.5,1,Under 100 EVs a site
+3744,Wandiligong,Wandiligong 3744,Wandiligong 3744,20,569,3.51,5,6,0,0,,0,"No site, under 100 EVs"
+3746,Eldorado,Eldorado 3746,Eldorado 3746,6,537,1.12,0,1,0,0,,0,"No site, under 100 EVs"
+3747,Beechworth,Beechworth 3747,Beechworth 3747,117,5303,2.21,21,26,2,1,58.5,1,Under 100 EVs a site
+3749,Yackandandah,Yackandandah 3749,Yackandandah 3749,60,2386,2.51,24,25,2,1,30.0,1,Under 100 EVs a site
+3750,Wollert,Wollert 3750,Wollert 3750,767,27097,2.83,300,114,0,0,,5,"No site, 100 or more EVs"
+3751,Woodstock,Woodstock 3751,Woodstock 3751,8,553,1.45,2,0,0,0,,0,"No site, under 100 EVs"
+3752,South Morang,South Morang 3752,South Morang 3752,505,20001,2.52,170,88,0,0,,5,"No site, 100 or more EVs"
+3753,Beveridge,Beveridge 3753,Beveridge 3753,183,8230,2.22,63,26,0,0,,5,"No site, 100 or more EVs"
+3754,Doreen,Doreen 3754,Doreen 3754,1137,36956,3.08,426,196,0,0,,5,"No site, 100 or more EVs"
+3755,Yan Yean,Yan Yean 3755,Yan Yean 3755,5,305,1.64,2,0,0,0,,0,"No site, under 100 EVs"
+3756,Wallan,Wallan 3756,Wallan 3756,242,17142,1.41,85,35,2,2,121.0,2,100 to 199 EVs a site
+3757,Whittlesea,Whittlesea 3757,Whittlesea 3757,125,9449,1.32,44,38,1,1,125.0,2,100 to 199 EVs a site
+3758,Wandong,Wandong 3758,Wandong 3758,25,2544,0.98,9,6,1,1,25.0,1,Under 100 EVs a site
+3759,Panton Hill,Panton Hill 3759,Panton Hill 3759,27,1127,2.4,11,5,0,0,,0,"No site, under 100 EVs"
+3760,Smiths Gully,Smiths Gully 3760,Smiths Gully 3760,5,409,1.22,3,5,0,0,,0,"No site, under 100 EVs"
+3761,St Andrews,St Andrews 3761,St Andrews 3761,37,1272,2.91,8,7,0,0,,0,"No site, under 100 EVs"
+3762,Bylands,Bylands 3762,Bylands 3762,0,242,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3763,Kinglake,Kinglake 3763,Kinglake 3763,18,1874,0.96,8,7,2,0,9.0,1,Under 100 EVs a site
+3764,Kilmore,Kilmore 3764,Kilmore 3764,125,11341,1.1,38,27,2,2,62.5,1,Under 100 EVs a site
+3765,Montrose,Montrose 3765,Montrose 3765,102,5674,1.8,30,23,0,0,,5,"No site, 100 or more EVs"
+3766,Kalorama,Kalorama 3766,Kalorama 3766,34,1037,3.28,10,5,0,0,,0,"No site, under 100 EVs"
+3767,Mount Dandenong,Mount Dandenong 3767,Mount Dandeno. 3767,38,1039,3.66,10,2,0,0,,0,"No site, under 100 EVs"
+3770,Coldstream,Coldstream 3770,Coldstream 3770,45,3691,1.22,10,15,0,0,,0,"No site, under 100 EVs"
+3775,Yarra Glen,Yarra Glen 3775,Yarra Glen 3775,71,4328,1.64,22,17,1,1,71.0,1,Under 100 EVs a site
+3777,Healesville,Healesville 3777,Healesville 3777,194,10577,1.83,32,36,2,1,97.0,1,Under 100 EVs a site
+3778,Narbethong,Narbethong 3778,Narbethong 3778,4,328,1.22,4,1,0,0,,0,"No site, under 100 EVs"
+3779,Marysville,Marysville 3779,Marysville 3779,13,646,2.01,3,3,0,0,,0,"No site, under 100 EVs"
+3781,Cockatoo,Cockatoo 3781,Cockatoo 3781,63,4055,1.55,16,12,0,0,,0,"No site, under 100 EVs"
+3782,Emerald,Emerald 3782,Emerald 3782,168,7544,2.23,51,32,0,0,,5,"No site, 100 or more EVs"
+3783,Gembrook,Gembrook 3783,Gembrook 3783,38,2507,1.52,9,10,0,0,,0,"No site, under 100 EVs"
+3785,Tremont,Tremont 3785,Tremont 3785,1,50,2.0,0,0,0,0,,0,"No site, under 100 EVs"
+3786,Ferny Creek,Ferny Creek 3786,Ferny Creek 3786,65,1325,4.91,15,8,0,0,,0,"No site, under 100 EVs"
+3787,Sassafras,Sassafras 3787,Sassafras 3787,42,844,4.98,9,8,0,0,,0,"No site, under 100 EVs"
+3788,Olinda,Olinda 3788,Olinda 3788,52,1588,3.27,11,12,0,0,,0,"No site, under 100 EVs"
+3789,Sherbrooke,Sherbrooke 3789,Sherbrooke 3789,12,256,4.69,5,4,0,0,,0,"No site, under 100 EVs"
+3791,Kallista,Kallista 3791,Kallista 3791,55,1345,4.09,19,13,0,0,,0,"No site, under 100 EVs"
+3792,The Patch,The Patch 3792,The Patch 3792,36,912,3.95,9,10,0,0,,0,"No site, under 100 EVs"
+3793,Monbulk,Monbulk 3793,Monbulk 3793,73,3611,2.02,19,12,0,0,,0,"No site, under 100 EVs"
+3795,Silvan,Silvan 3795,Silvan 3795,13,1837,0.71,3,4,0,0,,0,"No site, under 100 EVs"
+3796,Mount Evelyn,Mount Evelyn 3796,Mount Evelyn 3796,135,8298,1.63,36,25,0,0,,5,"No site, 100 or more EVs"
+3797,Yarra Junction,Yarra Junction 3797,Yarra Junction 3797,39,3924,0.99,8,13,1,1,39.0,1,Under 100 EVs a site
+3799,Warburton,Warburton 3799,Warburton 3799,57,5645,1.01,11,15,0,0,,0,"No site, under 100 EVs"
+3802,Endeavour Hills,Endeavour Hills 3802,Endeavour Hil. 3802,447,18388,2.43,177,79,0,0,,5,"No site, 100 or more EVs"
+3803,Hallam,Hallam 3803,Hallam 3803,188,12616,1.49,69,75,0,0,,5,"No site, 100 or more EVs"
+3804,Narre Warren North,Narre Warren North 3804,Narre Warren. 3804,211,8344,2.53,79,55,0,0,,5,"No site, 100 or more EVs"
+3805,Narre Warren,Narre Warren 3805,Narre Warren 3805,1017,45394,2.24,339,224,1,0,1017.0,4,500 or more EVs a site
+3806,Berwick,Berwick 3806,Berwick 3806,1797,44355,4.05,716,327,2,2,898.5,4,500 or more EVs a site
+3807,Beaconsfield,Beaconsfield 3807,Beaconsfield 3807,168,6646,2.53,59,34,0,0,,5,"No site, 100 or more EVs"
+3808,Beaconsfield Upper,Beaconsfield Upper 3808,Beaconsfield. 3808,73,3159,2.31,28,18,0,0,,0,"No site, under 100 EVs"
+3809,Officer,Officer 3809,Officer 3809,793,20754,3.82,314,119,0,0,,5,"No site, 100 or more EVs"
+3810,Pakenham,Pakenham 3810,Pakenham 3810,855,48918,1.75,324,154,1,1,855.0,4,500 or more EVs a site
+3812,Nar Nar Goon,Nar Nar Goon 3812,Nar Nar Goon 3812,42,3387,1.24,8,5,0,0,,0,"No site, under 100 EVs"
+3813,Tynong,Tynong 3813,Tynong 3813,14,1165,1.2,3,1,0,0,,0,"No site, under 100 EVs"
+3814,Garfield,Garfield 3814,Garfield 3814,29,2932,0.99,14,8,0,0,,0,"No site, under 100 EVs"
+3815,Bunyip,Bunyip 3815,Bunyip 3815,42,4050,1.04,16,7,0,0,,0,"No site, under 100 EVs"
+3816,Longwarry,Longwarry 3816,Longwarry 3816,24,3698,0.65,5,5,0,0,,0,"No site, under 100 EVs"
+3818,Drouin,Drouin 3818,Drouin 3818,274,17956,1.53,76,39,0,0,,5,"No site, 100 or more EVs"
+3820,Warragul,Warragul 3820,Warragul 3820,397,21199,1.87,99,65,3,1,132.3,2,100 to 199 EVs a site
+3821,Buln Buln,Buln Buln 3821,Buln Buln 3821,57,4095,1.39,17,14,0,0,,0,"No site, under 100 EVs"
+3822,Darnum,Darnum 3822,Darnum 3822,11,1352,0.81,2,1,0,0,,0,"No site, under 100 EVs"
+3823,Yarragon,Yarragon 3823,Yarragon 3823,47,2440,1.93,12,9,0,0,,0,"No site, under 100 EVs"
+3824,Trafalgar,Trafalgar 3824,Trafalgar 3824,63,5916,1.06,13,11,0,0,,0,"No site, under 100 EVs"
+3825,Moe,Moe 3825,Moe 3825,177,20522,0.86,36,28,3,3,59.0,1,Under 100 EVs a site
+3831,Neerim South,Neerim South 3831,Neerim South 3831,25,2406,1.04,10,4,0,0,,0,"No site, under 100 EVs"
+3832,Neerim Junction,Neerim Junction 3832,Neerim Juncti. 3832,7,377,1.86,2,0,0,0,,0,"No site, under 100 EVs"
+3833,Noojee,Noojee 3833,Noojee 3833,6,504,1.19,3,3,0,0,,0,"No site, under 100 EVs"
+3835,Thorpdale,Thorpdale 3835,Thorpdale 3835,3,881,0.34,1,0,0,0,,0,"No site, under 100 EVs"
+3840,Morwell,Morwell 3840,Morwell 3840,109,17740,0.61,35,31,2,2,54.5,1,Under 100 EVs a site
+3842,Churchill,Churchill 3842,Churchill 3842,23,4165,0.55,3,5,1,0,23.0,1,Under 100 EVs a site
+3844,Traralgon,Traralgon 3844,Traralgon 3844,445,32784,1.36,132,98,4,3,111.2,2,100 to 199 EVs a site
+3847,Rosedale,Rosedale 3847,Rosedale 3847,15,2777,0.54,2,1,0,0,,0,"No site, under 100 EVs"
+3850,Sale,Sale 3850,Sale 3850,177,14582,1.21,53,30,5,1,35.4,1,Under 100 EVs a site
+3851,Golden Beach,Golden Beach 3851,Golden Beach 3851,77,7732,1.0,20,10,0,0,,0,"No site, under 100 EVs"
+3852,East Sale,East Sale 3852,East Sale 3852,2,127,1.57,0,0,0,0,,0,"No site, under 100 EVs"
+3854,Glengarry,Glengarry 3854,Glengarry 3854,9,1882,0.48,2,1,0,0,,0,"No site, under 100 EVs"
+3856,Toongabbie,Toongabbie 3856,Toongabbie 3856,4,1205,0.33,1,2,0,0,,0,"No site, under 100 EVs"
+3857,Cowwarr,Cowwarr 3857,Cowwarr 3857,8,512,1.56,1,0,0,0,,0,"No site, under 100 EVs"
+3858,Heyfield,Heyfield 3858,Heyfield 3858,21,4279,0.49,3,4,1,1,21.0,1,Under 100 EVs a site
+3859,Tinamba,Tinamba 3859,Tinamba 3859,3,1383,0.22,0,0,0,0,,0,"No site, under 100 EVs"
+3860,Maffra,Maffra 3860,Maffra 3860,56,8621,0.65,12,6,2,2,28.0,1,Under 100 EVs a site
+3862,Stratford,Stratford 3862,Stratford 3862,30,4390,0.68,3,6,3,1,10.0,1,Under 100 EVs a site
+3864,Fernbank,Fernbank 3864,Fernbank 3864,0,303,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3865,Lindenow,Lindenow 3865,Lindenow 3865,0,837,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3869,Yinnar,Yinnar 3869,Yinnar 3869,23,2182,1.05,4,4,0,0,,0,"No site, under 100 EVs"
+3870,Boolarra,Boolarra 3870,Boolarra 3870,15,1644,0.91,2,2,0,0,,0,"No site, under 100 EVs"
+3871,Mirboo North,Mirboo North 3871,Mirboo North 3871,37,3329,1.11,6,6,1,1,37.0,1,Under 100 EVs a site
+3873,Gormandale,Gormandale 3873,Gormandale 3873,3,476,0.63,0,1,0,0,,0,"No site, under 100 EVs"
+3874,Woodside,Woodside 3874,Woodside 3874,5,927,0.54,2,1,0,0,,0,"No site, under 100 EVs"
+3875,Bairnsdale,Bairnsdale 3875,Bairnsdale 3875,187,22832,0.82,40,42,3,2,62.3,1,Under 100 EVs a site
+3878,Eagle Point,Eagle Point 3878,Eagle Point 3878,20,1417,1.41,5,2,0,0,,0,"No site, under 100 EVs"
+3880,Paynesville,Paynesville 3880,Paynesville 3880,43,4649,0.92,15,11,1,1,43.0,1,Under 100 EVs a site
+3882,Nicholson,Nicholson 3882,Nicholson 3882,9,1637,0.55,0,0,0,0,,0,"No site, under 100 EVs"
+3885,Bruthen,Bruthen 3885,Bruthen 3885,23,2444,0.94,1,3,4,2,5.8,1,Under 100 EVs a site
+3886,Newmerella,Newmerella 3886,Newmerella 3886,1,568,0.18,0,0,0,0,,0,"No site, under 100 EVs"
+3887,Nowa Nowa,Nowa Nowa 3887,Nowa Nowa 3887,1,503,0.2,0,0,0,0,,0,"No site, under 100 EVs"
+3888,Orbost,Orbost 3888,Orbost 3888,17,4307,0.39,3,4,2,1,8.5,1,Under 100 EVs a site
+3889,Bemm River,Bemm River 3889,Bemm River 3889,1,247,0.4,0,0,0,0,,0,"No site, under 100 EVs"
+3890,Cann River,Cann River 3890,Cann River 3890,1,543,0.18,0,1,2,2,0.5,1,Under 100 EVs a site
+3891,Genoa,Genoa 3891,Genoa 3891,0,209,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3892,Mallacoota,Mallacoota 3892,Mallacoota 3892,9,1317,0.68,2,2,1,1,9.0,1,Under 100 EVs a site
+3893,Tambo Crossing,Tambo Crossing 3893,Tambo Crossing 3893,0,52,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3895,Ensay,Ensay 3895,Ensay 3895,0,299,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3896,Swifts Creek,Swifts Creek 3896,Swifts Creek 3896,4,570,0.7,0,0,0,0,,0,"No site, under 100 EVs"
+3898,Omeo,Omeo 3898,Omeo 3898,7,1081,0.65,2,2,1,1,7.0,1,Under 100 EVs a site
+3900,Benambra,Benambra 3900,Benambra 3900,0,376,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3902,Johnsonville,Johnsonville 3902,Johnsonville 3902,3,586,0.51,0,1,0,0,,0,"No site, under 100 EVs"
+3903,Swan Reach,Swan Reach 3903,Swan Reach 3903,2,1110,0.18,0,0,0,0,,0,"No site, under 100 EVs"
+3904,Metung,Metung 3904,Metung 3904,31,2143,1.45,5,4,0,0,,0,"No site, under 100 EVs"
+3909,Lakes Entrance,Lakes Entrance 3909,Lakes Entrance 3909,57,8350,0.68,14,8,4,3,14.2,1,Under 100 EVs a site
+3910,Langwarrin,Langwarrin 3910,Langwarrin 3910,369,19343,1.91,86,63,0,0,,5,"No site, 100 or more EVs"
+3911,Baxter,Baxter 3911,Baxter 3911,67,3632,1.84,29,13,0,0,,0,"No site, under 100 EVs"
+3912,Somerville,Somerville 3912,Somerville 3912,217,15243,1.42,70,37,0,0,,5,"No site, 100 or more EVs"
+3913,Tyabb,Tyabb 3913,Tyabb 3913,55,3711,1.48,23,7,0,0,,0,"No site, under 100 EVs"
+3915,Hastings,Hastings 3915,Hastings 3915,97,9619,1.01,21,17,2,1,48.5,1,Under 100 EVs a site
+3916,Shoreham,Shoreham 3916,Shoreham 3916,64,1181,5.42,22,26,0,0,,0,"No site, under 100 EVs"
+3918,Bittern,Bittern 3918,Bittern 3918,66,3985,1.66,19,12,0,0,,0,"No site, under 100 EVs"
+3919,Crib Point,Crib Point 3919,Crib Point 3919,31,2969,1.04,3,5,0,0,,0,"No site, under 100 EVs"
+3920,Hmas Cerberus,Hmas Cerberus 3920,Hmas Cerberus 3920,3,553,0.54,2,0,0,0,,0,"No site, under 100 EVs"
+3921,French Island,French Island 3921,French Island 3921,1,242,0.41,0,0,0,0,,0,"No site, under 100 EVs"
+3922,Cowes,Cowes 3922,Cowes 3922,178,10885,1.64,48,45,3,1,59.3,1,Under 100 EVs a site
+3923,Rhyll,Rhyll 3923,Rhyll 3923,24,902,2.66,5,6,0,0,,0,"No site, under 100 EVs"
+3925,San Remo,San Remo 3925,San Remo 3925,115,4857,2.37,43,21,1,1,115.0,2,100 to 199 EVs a site
+3926,Balnarring,Balnarring 3926,Balnarring 3926,126,3459,3.64,36,31,0,0,,5,"No site, 100 or more EVs"
+3927,Somers,Somers 3927,Somers 3927,95,1755,5.41,26,24,0,0,,0,"No site, under 100 EVs"
+3928,Main Ridge,Main Ridge 3928,Main Ridge 3928,39,646,6.04,10,10,0,0,,0,"No site, under 100 EVs"
+3929,Flinders,Flinders 3929,Flinders 3929,70,1437,4.87,23,26,1,1,70.0,1,Under 100 EVs a site
+3930,Mount Eliza,Mount Eliza 3930,Mount Eliza 3930,771,15353,5.02,284,169,0,0,,5,"No site, 100 or more EVs"
+3931,Mornington,Mornington 3931,Mornington 3931,647,23640,2.74,176,139,4,1,161.8,2,100 to 199 EVs a site
+3933,Moorooduc,Moorooduc 3933,Moorooduc 3933,22,1395,1.58,10,6,0,0,,0,"No site, under 100 EVs"
+3934,Mount Martha,Mount Martha 3934,Mount Martha 3934,600,16240,3.69,174,133,1,0,600.0,4,500 or more EVs a site
+3936,Dromana,Dromana 3936,Dromana 3936,343,12835,2.67,96,80,1,1,343.0,3,200 to 499 EVs a site
+3937,Red Hill,Red Hill 3937,Red Hill 3937,83,1770,4.69,28,30,0,0,,0,"No site, under 100 EVs"
+3938,Mccrae,Mccrae 3938,Mccrae 3938,90,3262,2.76,29,23,0,0,,0,"No site, under 100 EVs"
+3939,Rosebud,Rosebud 3939,Rosebud 3939,323,14867,2.17,71,74,2,2,161.5,2,100 to 199 EVs a site
+3940,Capel Sound,Capel Sound 3940,Capel Sound 3940,42,4157,1.01,13,7,0,0,,0,"No site, under 100 EVs"
+3941,Rye,Rye 3941,Rye 3941,272,12906,2.11,105,70,2,1,136.0,2,100 to 199 EVs a site
+3942,Blairgowrie,Blairgowrie 3942,Blairgowrie 3942,108,3070,3.52,25,31,0,0,,5,"No site, 100 or more EVs"
+3943,Sorrento,Sorrento 3943,Sorrento 3943,104,2485,4.19,39,33,1,1,104.0,2,100 to 199 EVs a site
+3944,Portsea,Portsea 3944,Portsea 3944,65,1242,5.23,20,22,1,1,65.0,1,Under 100 EVs a site
+3945,Loch,Loch 3945,Loch 3945,20,1477,1.35,3,5,0,0,,0,"No site, under 100 EVs"
+3946,Bena,Bena 3946,Bena 3946,2,363,0.55,1,1,0,0,,0,"No site, under 100 EVs"
+3950,Korumburra,Korumburra 3950,Korumburra 3950,45,5596,0.8,13,8,2,2,22.5,1,Under 100 EVs a site
+3951,Outtrim,Outtrim 3951,Outtrim 3951,23,1386,1.66,8,8,0,0,,0,"No site, under 100 EVs"
+3953,Leongatha,Leongatha 3953,Leongatha 3953,98,10120,0.97,23,17,2,2,49.0,1,Under 100 EVs a site
+3954,Koonwarra,Koonwarra 3954,Koonwarra 3954,7,494,1.42,1,1,0,0,,0,"No site, under 100 EVs"
+3956,Venus Bay,Venus Bay 3956,Venus Bay 3956,54,4111,1.31,12,8,1,1,54.0,1,Under 100 EVs a site
+3957,Stony Creek,Stony Creek 3957,Stony Creek 3957,5,462,1.08,3,1,0,0,,0,"No site, under 100 EVs"
+3958,Buffalo,Buffalo 3958,Buffalo 3958,0,404,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3959,Sandy Point,Sandy Point 3959,Sandy Point 3959,31,1731,1.79,10,10,1,1,31.0,1,Under 100 EVs a site
+3960,Foster,Foster 3960,Foster 3960,55,3472,1.58,9,7,2,2,27.5,1,Under 100 EVs a site
+3962,Toora,Toora 3962,Toora 3962,8,1360,0.59,2,1,0,0,,0,"No site, under 100 EVs"
+3964,Port Franklin,Port Franklin 3964,Port Franklin 3964,0,201,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3965,Port Welshpool,Port Welshpool 3965,Port Welshpool 3965,8,290,2.76,3,3,0,0,,0,"No site, under 100 EVs"
+3966,Welshpool,Welshpool 3966,Welshpool 3966,7,912,0.77,1,0,0,0,,0,"No site, under 100 EVs"
+3967,Hedley,Hedley 3967,Hedley 3967,0,233,0.0,0,0,0,0,,0,"No site, under 100 EVs"
+3971,Yarram,Yarram 3971,Yarram 3971,28,5473,0.51,5,7,1,1,28.0,1,Under 100 EVs a site
+3975,Lynbrook,Lynbrook 3975,Lynbrook 3975,397,13543,2.93,172,87,1,1,397.0,3,200 to 499 EVs a site
+3976,Hampton Park,Hampton Park 3976,Hampton Park 3976,223,18386,1.21,100,48,0,0,,5,"No site, 100 or more EVs"
+3977,Cranbourne,Cranbourne 3977,Cranbourne 3977,2145,94835,2.26,794,398,6,3,357.5,3,200 to 499 EVs a site
+3978,Clyde North,Clyde North 3978,Clyde North 3978,1999,56058,3.57,832,291,5,4,399.8,3,200 to 499 EVs a site
+3979,Glen Alvie,Glen Alvie 3979,Glen Alvie 3979,8,585,1.37,4,1,0,0,,0,"No site, under 100 EVs"
+3980,Tooradin,Tooradin 3980,Tooradin 3980,23,3548,0.65,6,8,0,0,,0,"No site, under 100 EVs"
+3981,Koo Wee Rup,Koo Wee Rup 3981,Koo Wee Rup 3981,52,6200,0.84,13,9,0,0,,0,"No site, under 100 EVs"
+3984,Lang Lang,Lang Lang 3984,Lang Lang 3984,138,8706,1.59,32,26,1,1,138.0,2,100 to 199 EVs a site
+3987,Nyora,Nyora 3987,Nyora 3987,16,1943,0.82,6,5,0,0,,0,"No site, under 100 EVs"
+3988,Poowong,Poowong 3988,Poowong 3988,7,1611,0.43,1,2,0,0,,0,"No site, under 100 EVs"
+3990,Glen Forbes,Glen Forbes 3990,Glen Forbes 3990,2,247,0.81,0,0,0,0,,0,"No site, under 100 EVs"
+3991,Bass,Bass 3991,Bass 3991,9,622,1.45,1,1,0,0,,0,"No site, under 100 EVs"
+3992,Dalyston,Dalyston 3992,Dalyston 3992,26,1569,1.66,7,2,0,0,,0,"No site, under 100 EVs"
+3995,Wonthaggi,Wonthaggi 3995,Wonthaggi 3995,242,12332,1.96,59,60,2,1,121.0,2,100 to 199 EVs a site
+3996,Inverloch,Inverloch 3996,Inverloch 3996,162,6846,2.37,35,30,3,2,54.0,1,Under 100 EVs a site

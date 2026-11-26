@@ -1,0 +1,156 @@
+table Postcodes
+	lineageTag: 799fe323-68fc-705c-fae2-64be5e4e8fba
+
+	/// Registered electric vehicles (fuel type E, class 2) at 30 September 2026
+	measure 'Total EVs' = SUM ( Postcodes[evs] )
+		formatString: #,0
+		lineageTag: 2fe9a913-388a-5694-2fce-798812c6294e
+
+	/// All registered vehicles in class 2 at 30 September 2026
+	measure 'Total vehicles' = SUM ( Postcodes[vehicles] )
+		formatString: #,0
+		lineageTag: b3ec16ae-20fb-32e1-c51d-d27513eff762
+
+	/// Public charging sites (OpenStreetMap and the Victorian Government list)
+	measure 'Charging sites' = SUM ( Postcodes[charging_sites] )
+		formatString: #,0
+		lineageTag: 05c8d061-e066-a7da-c9ba-67660a10e24e
+
+	/// Electric vehicles per public charging site; blank where there is no site
+	measure 'EVs per site' = DIVIDE ( [Total EVs], [Charging sites] )
+		formatString: #,0
+		lineageTag: 98083533-764f-2351-ad93-2b981f4d8aed
+
+	/// EVs registered in postcodes with no public charging site
+	measure 'EVs in postcodes with no site' = CALCULATE ( [Total EVs], Postcodes[charging_sites] = 0 )
+		formatString: #,0
+		lineageTag: 14134791-87be-08f5-3630-92868bbd23e7
+
+	measure 'Postcodes with 100+ EVs and no site' = COUNTROWS ( FILTER ( Postcodes, Postcodes[charging_sites] = 0 && Postcodes[evs] >= 100 ) )
+		formatString: #,0
+		lineageTag: 49494383-d6f1-bcdc-ecb3-0bb199c2f69b
+
+	column postcode
+		dataType: string
+		lineageTag: c44fe6ae-4a61-14d9-7c52-bf6044df7473
+		summarizeBy: none
+		sourceColumn: postcode
+
+		annotation SummarizationSetBy = Automatic
+
+	column place
+		dataType: string
+		lineageTag: 67a15b56-8e72-e505-6c61-abaf24365bbc
+		summarizeBy: none
+		sourceColumn: place
+
+		annotation SummarizationSetBy = Automatic
+
+	column postcode_label
+		dataType: string
+		lineageTag: dac0017a-a7d0-3fff-7057-27c746753aac
+		summarizeBy: none
+		sourceColumn: postcode_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column short_label
+		dataType: string
+		lineageTag: 66c803e2-bcfd-e855-2b40-c94aad4167ec
+		summarizeBy: none
+		sourceColumn: short_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column evs
+		dataType: int64
+		formatString: #,0
+		lineageTag: e565f045-87ca-badb-de15-0e149d115806
+		summarizeBy: none
+		sourceColumn: evs
+
+		annotation SummarizationSetBy = Automatic
+
+	column vehicles
+		dataType: int64
+		formatString: #,0
+		lineageTag: 35522324-1676-ba47-de2d-0dc9990bbe7c
+		summarizeBy: none
+		sourceColumn: vehicles
+
+		annotation SummarizationSetBy = Automatic
+
+	column teslas
+		dataType: int64
+		formatString: #,0
+		lineageTag: 9ae971a0-f9ba-4b8a-ab5e-b937c49a7318
+		summarizeBy: none
+		sourceColumn: teslas
+
+		annotation SummarizationSetBy = Automatic
+
+	column evs_jun_2023
+		dataType: int64
+		formatString: #,0
+		lineageTag: 250a21be-5af2-1159-9e29-be258d09cf38
+		summarizeBy: none
+		sourceColumn: evs_jun_2023
+
+		annotation SummarizationSetBy = Automatic
+
+	column charging_sites
+		dataType: int64
+		formatString: #,0
+		lineageTag: b0a67a69-754a-4a3a-c73a-bbed8a205506
+		summarizeBy: none
+		sourceColumn: charging_sites
+
+		annotation SummarizationSetBy = Automatic
+
+	column fast_sites
+		dataType: int64
+		formatString: #,0
+		lineageTag: 97ef50b2-9194-108a-2e15-7abbc306c906
+		summarizeBy: none
+		sourceColumn: fast_sites
+
+		annotation SummarizationSetBy = Automatic
+
+	column evs_per_site
+		dataType: double
+		formatString: #,0
+		lineageTag: e0c5e727-4615-c12e-31af-11d7ac6a9273
+		summarizeBy: none
+		sourceColumn: evs_per_site
+
+		annotation SummarizationSetBy = Automatic
+
+	column site_class
+		dataType: int64
+		formatString: 0
+		lineageTag: f82d5de5-f01d-6dd2-789f-4fd376f7f0eb
+		summarizeBy: none
+		sourceColumn: site_class
+
+		annotation SummarizationSetBy = Automatic
+
+	column public_charging
+		dataType: string
+		lineageTag: fb5a6e96-7e64-b66d-f4d3-f4e031ce68c5
+		summarizeBy: none
+		sourceColumn: public_charging
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Postcodes = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(GetFile("tables/postcodes.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Kept = Table.SelectColumns(Promoted, {"postcode", "place", "postcode_label", "short_label", "evs", "vehicles", "teslas", "evs_jun_2023", "charging_sites", "fast_sites", "evs_per_site", "site_class", "public_charging"}),
+				    Typed = Table.TransformColumnTypes(Kept, {{"postcode", type text}, {"place", type text}, {"postcode_label", type text}, {"short_label", type text}, {"evs", Int64.Type}, {"vehicles", Int64.Type}, {"teslas", Int64.Type}, {"evs_jun_2023", Int64.Type}, {"charging_sites", Int64.Type}, {"fast_sites", Int64.Type}, {"evs_per_site", type number}, {"site_class", Int64.Type}, {"public_charging", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

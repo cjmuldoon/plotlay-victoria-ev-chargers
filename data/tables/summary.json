@@ -1,0 +1,173 @@
+{
+ "data_date": {
+  "dtp": "Department of Transport and Planning, Whole Fleet Vehicle Registration Snapshot by Postcode, Q2 2023 to Q3 2026 (30 September 2026)",
+  "osm": "OpenStreetMap, extract of 13 November 2026",
+  "gov": "Government Funded Public EV Chargers (DEECA), as at 22 November 2026"
+ },
+ "quarters": [
+  "2023Q2",
+  "2023Q3",
+  "2023Q4",
+  "2024Q1",
+  "2024Q2",
+  "2024Q3",
+  "2024Q4",
+  "2025Q1",
+  "2025Q2",
+  "2025Q3",
+  "2025Q4",
+  "2026Q1",
+  "2026Q2",
+  "2026Q3"
+ ],
+ "state": {
+  "evs": 157370,
+  "evs_first": 34044,
+  "growth_x": 4.6,
+  "vehicles": 5809107,
+  "per_1000": 27.1,
+  "per_1000_first": 6.3,
+  "teslas": 55109,
+  "tesla_pct": 35,
+  "unmatched": 146,
+  "evs_in_postcodes": 157224,
+  "by_quarter": {
+   "2023Q2": 34044,
+   "2023Q3": 39562,
+   "2023Q4": 44907,
+   "2024Q1": 51533,
+   "2024Q2": 58552,
+   "2024Q3": 64168,
+   "2024Q4": 70646,
+   "2025Q1": 76333,
+   "2025Q2": 85281,
+   "2025Q3": 94435,
+   "2025Q4": 102879,
+   "2026Q1": 114062,
+   "2026Q2": 135418,
+   "2026Q3": 157370
+  }
+ },
+ "sites": {
+  "all": 540,
+  "fast": 345,
+  "osm": 516,
+  "gov": {
+   "all": 152,
+   "in_osm": 116,
+   "added": 24,
+   "future": 11,
+   "outside": 1
+  },
+  "evs_per_site": 291,
+  "postcodes": 694,
+  "postcodes_with": 270,
+  "evs_per_fast_site": 456
+ },
+ "no_site": {
+  "postcodes": 424,
+  "postcodes_100": 96,
+  "evs_100": 41104,
+  "share_100_pct": 26,
+  "top": [
+   {
+    "code": "3130",
+    "place": "Blackburn",
+    "evs": 1267,
+    "share_pct": 5.17
+   },
+   {
+    "code": "3754",
+    "place": "Doreen",
+    "evs": 1137,
+    "share_pct": 3.08
+   },
+   {
+    "code": "3204",
+    "place": "Bentleigh",
+    "evs": 1136,
+    "share_pct": 5.04
+   },
+   {
+    "code": "3146",
+    "place": "Glen Iris",
+    "evs": 1094,
+    "share_pct": 6.23
+   },
+   {
+    "code": "3104",
+    "place": "Balwyn North",
+    "evs": 1087,
+    "share_pct": 7.21
+   },
+   {
+    "code": "3336",
+    "place": "Fraser Rise",
+    "evs": 1081,
+    "share_pct": 3.84
+   },
+   {
+    "code": "3165",
+    "place": "Bentleigh East",
+    "evs": 970,
+    "share_pct": 4.53
+   },
+   {
+    "code": "3133",
+    "place": "Vermont South",
+    "evs": 889,
+    "share_pct": 5.16
+   },
+   {
+    "code": "3127",
+    "place": "Surrey Hills",
+    "evs": 821,
+    "share_pct": 6.06
+   },
+   {
+    "code": "3012",
+    "place": "West Footscray",
+    "evs": 818,
+    "share_pct": 3.71
+   },
+   {
+    "code": "3809",
+    "place": "Officer",
+    "evs": 793,
+    "share_pct": 3.82
+   },
+   {
+    "code": "3070",
+    "place": "Northcote",
+    "evs": 787,
+    "share_pct": 5.11
+   },
+   {
+    "code": "3930",
+    "place": "Mount Eliza",
+    "evs": 771,
+    "share_pct": 5.02
+   },
+   {
+    "code": "3750",
+    "place": "Wollert",
+    "evs": 767,
+    "share_pct": 2.83
+   },
+   {
+    "code": "3188",
+    "place": "Hampton",
+    "evs": 729,
+    "share_pct": 5.38
+   }
+  ]
+ },
+ "classes": {
+  "none": 328,
+  "a": 123,
+  "none100": 96,
+  "c": 67,
+  "b": 47,
+  "d": 33
+ }
+}

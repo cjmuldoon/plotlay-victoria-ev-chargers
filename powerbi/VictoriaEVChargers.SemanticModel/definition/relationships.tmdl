@@ -1,0 +1,3 @@
+relationship 66e3f132-3f7f-ffb0-6036-c21ab35d7063
+	fromColumn: Quarters.postcode
+	toColumn: Postcodes.postcode

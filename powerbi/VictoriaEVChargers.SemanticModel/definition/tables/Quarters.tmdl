@@ -1,0 +1,66 @@
+table Quarters
+	lineageTag: 5ecde7e2-25f7-4dcd-d7b5-5a349f16bb92
+
+	/// Electric vehicles at the end of the quarter
+	measure 'EVs on the register' = SUM ( Quarters[evs] )
+		formatString: #,0
+		lineageTag: 25504a0b-3ac7-35c5-58bb-8e6ae2337bc1
+
+	measure 'EVs per 1,000 vehicles' = DIVIDE ( SUM ( Quarters[evs] ), SUM ( Quarters[vehicles] ) ) * 1000
+		formatString: 0.0
+		lineageTag: 19dba28a-cd00-c15f-1383-13f412fc5b3c
+
+	column postcode
+		dataType: string
+		lineageTag: 73a2301e-5e9b-09bb-2085-f6d778869049
+		summarizeBy: none
+		sourceColumn: postcode
+
+		annotation SummarizationSetBy = Automatic
+
+	column quarter
+		dataType: string
+		lineageTag: 8f8847e4-c664-2300-1159-1a49a03cd79b
+		summarizeBy: none
+		sourceColumn: quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column date
+		dataType: string
+		lineageTag: dc628990-6735-8c34-fbdf-15019c93438f
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+	column evs
+		dataType: int64
+		formatString: #,0
+		lineageTag: 78987304-192f-d4a2-a9ac-1952f9e2a565
+		summarizeBy: none
+		sourceColumn: evs
+
+		annotation SummarizationSetBy = Automatic
+
+	column vehicles
+		dataType: int64
+		formatString: #,0
+		lineageTag: 8abcdd4d-6b3e-f03f-98e4-758b069b2f19
+		summarizeBy: none
+		sourceColumn: vehicles
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Quarters = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(GetFile("tables/quarters.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Kept = Table.SelectColumns(Promoted, {"postcode", "quarter", "date", "evs", "vehicles"}),
+				    Typed = Table.TransformColumnTypes(Kept, {{"postcode", type text}, {"quarter", type text}, {"date", type text}, {"evs", Int64.Type}, {"vehicles", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

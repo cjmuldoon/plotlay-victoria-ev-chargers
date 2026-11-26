@@ -1,0 +1,36 @@
+How many electric vehicles share each public charger in Victoria?
+Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+CODE
+  The notebook, scripts/rebuild_tables.py and the Power BI project are licensed under the MIT licence (LICENSE).
+
+DATA WE MADE
+  data/tables/postcodes.csv, quarters.csv and summary.json, the shapes in data/geometry/ and the visuals are licensed
+  under Creative Commons Attribution 4.0 International (LICENSE-DATA). Please credit: "Victoria EV chargers: Plotlay
+  (getplotlay.com), from Victorian Government, OpenStreetMap and ABS data".
+  data/tables/charging_sites.csv is a derived database of OpenStreetMap data and is made available under the Open
+  Database Licence (LICENSE-ODbL): © OpenStreetMap contributors.
+
+UPSTREAM SOURCES
+
+  Department of Transport and Planning, Victoria: Whole Fleet Vehicle Registration Snapshot by Postcode, quarterly
+  files Q2 2023 to Q3 2026 (https://opendata.transport.vic.gov.au/dataset/whole-fleet-vehicle-registration-snapshot-by-postcode). Creative Commons Attribution 4.0. Changes: fuel type E and all vehicles in class 2
+  added up by postcode and quarter.
+
+  Department of Energy, Environment and Climate Action, Victoria: Government Funded Public EV Chargers, as at
+  22 November 2026 (https://discover.data.vic.gov.au/dataset/government-funded-public-ev-chargers). Creative Commons Attribution 4.0. Changes: sites more than 200 m from an OpenStreetMap site
+  added; sites due to open from November 2026 left out.
+
+  OpenStreetMap: amenity=charging_station in Victoria, extract of 13 November 2026 (Geofabrik). © OpenStreetMap
+  contributors, Open Database Licence. Changes: access=private left out, ways reduced to a point, placed in postcodes.
+
+  Australian Bureau of Statistics: ASGS Edition 3 postal areas. Creative Commons Attribution 4.0. Based on Australian
+  Bureau of Statistics data. Changes: simplified and converted by Plotlay.
+
+  Place names from G-NAF, August 2026: incorporates or developed using G-NAF © Geoscape Australia licensed by the
+  Commonwealth of Australia under the Open Geo-coded National Address File (G-NAF) End User Licence Agreement.
+
+  The map pictures in visuals/ are drawn over Plotlay's Ink base map, made from OpenStreetMap: © OpenStreetMap
+  contributors (ODbL), tiles Protomaps.
+
+Independent work using open data, not endorsed by the Victorian Government, the ABS or OpenStreetMap.

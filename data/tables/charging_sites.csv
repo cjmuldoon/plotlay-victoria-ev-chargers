@@ -1,0 +1,541 @@
+source,osm_id,name,operator,access,capacity,fast,postcode,lat,lng
+OpenStreetMap,n4027662399,Tesla Supercharger,Tesla,yes,10,yes,3666,-36.752817,145.573442
+OpenStreetMap,n4027663540,Tesla Supercharger,Tesla,yes,6,yes,3690,-36.123778,146.890052
+OpenStreetMap,n4332286415,Tesla Destination Charger,Tesla,,4,no,3145,-37.887228,145.082491
+OpenStreetMap,n4332305132,,,,,no,3350,-37.575365,143.866415
+OpenStreetMap,n4332324003,,Museums Victoria,,2,no,3053,-37.804288,144.97198
+OpenStreetMap,n4356704673,Tesla Supercharger,Tesla,,4,yes,3121,-37.832172,144.995709
+OpenStreetMap,n4559150341,Tesla Supercharger,Tesla,yes,6,yes,3355,-37.534631,143.82264
+OpenStreetMap,n4776101051,,,,,no,3168,-37.905445,145.133609
+OpenStreetMap,n4776121605,,Chargefox,,,no,3058,-37.741252,144.970102
+OpenStreetMap,n4776130324,,,,,no,3777,-37.65072,145.502984
+OpenStreetMap,n4896269173,ChargePoint,ChargePoint,,,no,3192,-37.958451,145.053495
+OpenStreetMap,n5334248922,,,,,no,3304,-37.921672,141.275629
+OpenStreetMap,n5553840397,,,,,no,3058,-37.740736,144.96978
+OpenStreetMap,n5879749471,,Chargefox,yes,,yes,3056,-37.771424,144.961966
+OpenStreetMap,n6012351152,RACV,Chargefox,,4,yes,3666,-36.743036,145.590989
+OpenStreetMap,n6217636780,,Chargefox,yes,8,yes,3691,-36.073968,146.726769
+OpenStreetMap,n6294718962,,RACV,,2,no,3363,-37.443884,143.890514
+OpenStreetMap,n6456676767,Tesla Supercharger,Tesla,yes,4,yes,3738,-36.58702,146.759299
+OpenStreetMap,n6456731585,ChargePoint,ChargePoint,,,no,3202,-37.950528,145.080672
+OpenStreetMap,n6456735006,ChargePoint,ChargePoint,,,no,3170,-37.921439,145.157707
+OpenStreetMap,n6456735596,ChargePoint,ChargePoint,,,no,3150,-37.87483,145.165502
+OpenStreetMap,n6460737186,,,,4,no,3220,-38.143323,144.361232
+OpenStreetMap,n6562161992,,,,3,no,3046,-37.723704,144.920963
+OpenStreetMap,n6566927907,,Darebin City Council,yes,1,no,3072,-37.740117,145.005085
+OpenStreetMap,n6573455731,,RACV,yes,4,no,3000,-37.816007,144.959741
+OpenStreetMap,n6573455732,,Alto Hotel,customers,1,no,3000,-37.81638,144.954767
+OpenStreetMap,n6573455737,,,yes,,no,3000,-37.813256,144.955912
+OpenStreetMap,n6573455738,,,yes,2,no,3000,-37.814346,144.961806
+OpenStreetMap,n6573455739,,,yes,2,no,3000,-37.81826,144.963955
+OpenStreetMap,n6573455740,,GreenCo,yes,,no,3000,-37.816218,144.970794
+OpenStreetMap,n6573455741,,,,,no,3000,-37.815386,144.970037
+OpenStreetMap,n6573455742,,,customers,,no,3000,-37.814486,144.973078
+OpenStreetMap,n6573455743,,Secure Parking,yes,2,no,3000,-37.81256,144.969566
+OpenStreetMap,n6573455744,,QT,customers,,no,3000,-37.813368,144.968138
+OpenStreetMap,n6585408270,,Chargefox,,,yes,3228,-38.340169,144.311361
+OpenStreetMap,n6585419253,,Chargefox,,,yes,3042,-37.713658,144.885488
+OpenStreetMap,n6604720986,,,,,no,3996,-38.649051,145.685827
+OpenStreetMap,n6663145566,,Evie Networks,,2,yes,3977,-38.087086,145.279571
+OpenStreetMap,n6704482109,,,,,yes,3018,-37.86395,144.830228
+OpenStreetMap,n6720432773,Vessel charging station,,,,no,3008,-37.818809,144.942609
+OpenStreetMap,n6775859672,,,customers,1,no,3000,-37.809708,144.969259
+OpenStreetMap,n6775859673,,Secure Parking,,,no,3000,-37.810068,144.970496
+OpenStreetMap,n6775859674,,Arrow on Swanston,customers,,no,3053,-37.805515,144.963322
+OpenStreetMap,n6775859675,,,customers,,no,3053,-37.802245,144.966969
+OpenStreetMap,n6775859678,,Melbourne Museum,customers,2,no,3053,-37.804471,144.973354
+OpenStreetMap,n6775859679,,Jet Charge,,1,no,3051,-37.801431,144.942701
+OpenStreetMap,n6775859680,,The Green Guys,,,no,3051,-37.801086,144.942823
+OpenStreetMap,n6775859681,,The District Docklands,customers,1,no,3008,-37.812617,144.939222
+OpenStreetMap,n6775859682,,The District Docklands,customers,,no,3008,-37.81298,144.937008
+OpenStreetMap,n6775859684,,Flagstaff City Inn,,,no,3003,-37.810004,144.950997
+OpenStreetMap,n6775895585,,,,,no,3205,-37.831953,144.960765
+OpenStreetMap,n6775895586,,,,,no,3205,-37.832206,144.969221
+OpenStreetMap,n6816255780,Tesla Supercharger,Tesla,yes,6,yes,3550,-36.774565,144.306463
+OpenStreetMap,n6839063086,,,,,no,3915,-38.299813,145.170503
+OpenStreetMap,n6914078647,,Chargefox,,6,yes,3825,-38.184512,146.23757
+OpenStreetMap,n6926521128,,NRMA,,,yes,3500,-34.18882,142.162711
+OpenStreetMap,n6967811174,Tesla Supercharger,Tesla,yes,,yes,3039,-37.764406,144.922219
+OpenStreetMap,n7104312656,,Chargefox,,2,no,3460,-37.342638,144.142332
+OpenStreetMap,n7110814863,,"Tesla, Inc.",,,no,3377,-37.283372,142.933923
+OpenStreetMap,n7149039454,,Chargefox,yes,1,yes,3046,-37.718992,144.961479
+OpenStreetMap,n7370307097,,Chargefox,,,yes,3350,-37.561326,143.862302
+OpenStreetMap,n7416508372,,,,,no,3207,-37.824408,144.924476
+OpenStreetMap,n7416508373,,,,,no,3207,-37.824384,144.924467
+OpenStreetMap,n7416508374,,,,,no,3207,-37.824362,144.924463
+OpenStreetMap,n7500495489,,,,2,no,3057,-37.771998,144.978984
+OpenStreetMap,n7612243561,,Evie Networks,,4,yes,3664,-36.907512,145.239918
+OpenStreetMap,n7818245016,,,,,no,3168,-37.920833,145.140018
+OpenStreetMap,n7987569797,,Chargefox,yes,2,yes,3232,-38.536642,143.974263
+OpenStreetMap,n8028020165,,Chargefox,yes,8,yes,3400,-36.711126,142.201977
+OpenStreetMap,n8195721669,,Evie Networks,,,no,3083,-37.678497,145.07305
+OpenStreetMap,n8219338731,,Evie Networks,,,yes,3338,-37.722791,144.572162
+OpenStreetMap,n8280062891,,Central Victorian Greenhouse Alliance,yes,2,yes,3465,-37.050847,143.741488
+OpenStreetMap,n8280179360,,,,4,no,3171,-37.92796,145.143139
+OpenStreetMap,n8333995490,,Chargefox,yes,2,no,3995,-38.66806,145.605589
+OpenStreetMap,n8384096764,,,,2,no,3233,-38.757058,143.668345
+OpenStreetMap,n8441518529,Tesla Destination Charger,Tesla,,,no,3909,-37.881056,147.984948
+OpenStreetMap,n8456443961,,EVolution,,2,no,3922,-38.451366,145.240284
+OpenStreetMap,n8477352112,Evie Dandenong North,Evie Networks,,2,yes,3175,-37.971308,145.223855
+OpenStreetMap,n8512844540,,Central Victorian Greenhouse Alliance,,2,yes,3517,-36.575759,143.867604
+OpenStreetMap,n8562296543,Tesla Supercharger,Tesla,yes,,yes,3123,-37.829253,145.056178
+OpenStreetMap,n8573118340,,Central Victorian Greenhouse Alliance,,,yes,3850,-38.112104,147.063117
+OpenStreetMap,n8573119373,,Central Victorian Greenhouse Alliance,,1,yes,3579,-35.734412,143.921335
+OpenStreetMap,n8597596498,Tesla Supercharger,Tesla,yes,4,yes,3717,-37.209885,145.426068
+OpenStreetMap,n8620612761,,EnergyAustralia,,,yes,3825,-38.180544,146.347726
+OpenStreetMap,n8645337003,,Central Victorian Greenhouse Alliance,,,yes,3453,-36.998633,144.260903
+OpenStreetMap,n8687625054,Tesla Supercharger,Tesla,yes,10,yes,3250,-38.341348,143.593013
+OpenStreetMap,n8690279176,,Central Victorian Greenhouse Alliance,,,no,3564,-36.127142,144.748
+OpenStreetMap,n8711272569,Tesla Supercharger,Tesla,yes,6,yes,3214,-38.065105,144.382446
+OpenStreetMap,n8714688412,,Central Victorian Greenhouse Alliance,,,no,3568,-35.807933,144.220796
+OpenStreetMap,n8770992013,,Evie Networks,,,yes,3038,-37.696564,144.782151
+OpenStreetMap,n8778736867,,,,2,no,3215,-38.129301,144.345306
+OpenStreetMap,n8848048175,,Central Victorian Greenhouse Alliance,,,no,3551,-36.74051,143.900199
+OpenStreetMap,n8858740996,,Chargefox,,22,no,3170,-37.936522,145.190715
+OpenStreetMap,n8858753812,,Chargefox,yes,,no,3174,-37.952883,145.18007
+OpenStreetMap,n8943191752,,Chargefox,,,no,3191,-37.959364,145.017674
+OpenStreetMap,n8962371069,Tesla Destination Charger,Tesla,,2,no,3941,-38.370926,144.820926
+OpenStreetMap,n9026039108,Tesla Supercharger,Tesla,yes,3,yes,3825,-38.173012,146.259055
+OpenStreetMap,n9058271716,,Central Victorian Greenhouse Alliance,,2,yes,3527,-36.079039,143.226729
+OpenStreetMap,n9058276006,,Central Victorian Greenhouse Alliance,,2,yes,3444,-37.247005,144.452494
+OpenStreetMap,n9058291617,,Central Victorian Greenhouse Alliance,,2,yes,3450,-37.066793,144.217816
+OpenStreetMap,n9072184481,,Central Victorian Greenhouse Alliance,,,yes,3490,-35.071009,142.315616
+OpenStreetMap,n9072216068,,Central Victorian Greenhouse Alliance,,2,yes,3533,-35.504058,142.851683
+OpenStreetMap,n9092859485,,Central Victorian Greenhouse Alliance,,,yes,3549,-34.584844,142.774654
+OpenStreetMap,n9092865942,,Central Victorian Greenhouse Alliance,,2,yes,3585,-35.340942,143.561703
+OpenStreetMap,n9139174626,,Linga Network,,,no,3423,-36.14237,141.987802
+OpenStreetMap,n9139223343,,Linga Network,,,no,3414,-36.454613,142.026051
+OpenStreetMap,n9150530738,,Central Victorian Greenhouse Alliance,,2,yes,3442,-37.355837,144.528833
+OpenStreetMap,n9150544914,,Central Victorian Greenhouse Alliance,,2,yes,3630,-36.380305,145.400324
+OpenStreetMap,n9150566549,,Central Victorian Greenhouse Alliance,,2,yes,3518,-36.41795,143.613898
+OpenStreetMap,n9217134714,Tesla Supercharger,Tesla,yes,6,yes,3931,-38.234366,145.051107
+OpenStreetMap,n9222837083,IKEA,Chargefox,,4,no,3171,-37.927175,145.14359
+OpenStreetMap,n9278772628,,EVUp,,2,no,3381,-37.195536,142.609287
+OpenStreetMap,n9291799180,Tesla Supercharger,Tesla,yes,8,yes,3280,-38.381323,142.519286
+OpenStreetMap,n9295253802,,,,,no,3217,-38.215968,144.318126
+OpenStreetMap,n9314985309,Tesla Supercharger,Tesla,yes,8,yes,3400,-36.715855,142.196435
+OpenStreetMap,n9323036820,Evie Networks Chelsea,Evie Networks,,2,yes,3196,-38.054764,145.115942
+OpenStreetMap,n9426555291,,Evie Networks,,,no,3067,-37.804397,144.993326
+OpenStreetMap,n9679133660,,Chargefox,yes,2,no,3338,-37.7152,144.59976
+OpenStreetMap,n9712993934,Linga Networks,,,,no,3418,-36.332841,141.649567
+OpenStreetMap,n9738634914,,Evie Networks,,2,yes,3943,-38.338606,144.737053
+OpenStreetMap,n9750631071,,,yes,,no,3064,-37.616319,144.914837
+OpenStreetMap,n9797555741,,Evie Networks,,2,yes,3178,-37.921395,145.237506
+OpenStreetMap,n9852170665,,Evie Networks,,,yes,3134,-37.831926,145.213963
+OpenStreetMap,n9880056998,,Central Victorian Greenhouse Alliance,,,yes,3971,-38.564447,146.674721
+OpenStreetMap,n9930952737,,,yes,2,no,3071,-37.763711,145.023233
+OpenStreetMap,n9930952738,,,yes,2,no,3071,-37.763706,145.023185
+OpenStreetMap,n9930952741,,,yes,2,no,3071,-37.7637,145.02313
+OpenStreetMap,n10007612223,,Evie Networks,yes,50,yes,3032,-37.772611,144.915259
+OpenStreetMap,n10010196224,,Jetcharge,yes,2,no,3199,-38.143869,145.122719
+OpenStreetMap,n10042338532,,Evie Networks,,4,yes,3352,-37.564742,143.934527
+OpenStreetMap,n10060883781,,Evie Networks,,,yes,3915,-38.308256,145.191895
+OpenStreetMap,n10062824393,,Central Victorian Greenhouse Alliance,,2,yes,3888,-37.705732,148.455995
+OpenStreetMap,n10100811799,,bp pulse,,,yes,3089,-37.680261,145.123365
+OpenStreetMap,n10118356075,,Central Victorian Greenhouse Alliance,,,yes,3890,-37.565097,149.151978
+OpenStreetMap,n10156617736,,BP Pulse,,6,yes,3187,-37.900135,145.006997
+OpenStreetMap,n10172694522,Tesla Supercharger,Tesla,yes,3,yes,3890,-37.565155,149.152102
+OpenStreetMap,n10182377477,,Central Victorian Greenhouse Alliance,,,yes,3318,-37.036696,141.296566
+OpenStreetMap,n10184502299,Evie Networks,Evie Networks,,,yes,3038,-37.726438,144.808213
+OpenStreetMap,n10184521127,,Evie Networks,,,yes,3143,-37.863106,145.02685
+OpenStreetMap,n10184551929,,Evie Networks,,,yes,3419,-36.377709,141.238379
+OpenStreetMap,n10184611930,,EVup,,,no,3351,-37.711729,142.840967
+OpenStreetMap,n10205558112,,Central Victorian Greenhouse Alliance,yes,2,yes,3898,-37.101041,147.591202
+OpenStreetMap,n10205699729,,Central Victorian Greenhouse Alliance,,,no,3875,-37.825549,147.627679
+OpenStreetMap,n10224669726,,Foxcharger,,,no,3162,-37.880807,145.022541
+OpenStreetMap,n10224669728,,Foxcharger,,,no,3162,-37.880813,145.022589
+OpenStreetMap,n10271676341,Tesla Supercharger,Tesla,yes,12,yes,3128,-37.837722,145.134713
+OpenStreetMap,n10309600584,Tesla Supercharger,Tesla,yes,6,yes,3630,-36.384367,145.400985
+OpenStreetMap,n10312526546,,,,,no,3217,-38.228002,144.339843
+OpenStreetMap,n10606057530,,,,2,no,3168,-37.908123,145.131902
+OpenStreetMap,n10720898724,,Evie Networks,,,yes,3844,-38.195671,146.532972
+OpenStreetMap,n10724628252,,Chargefox,,2,yes,3978,-38.093281,145.341787
+OpenStreetMap,n10724639943,,Evie Networks,,4,yes,3975,-38.051231,145.256961
+OpenStreetMap,n10744208052,,bp pulse,,4,yes,3678,-36.440021,146.249794
+OpenStreetMap,n10744312168,,AmpCharge,,4,yes,3025,-37.846731,144.809233
+OpenStreetMap,n10744341618,,Evie Networks,yes,2,yes,3677,-36.354976,146.322492
+OpenStreetMap,n10744548980,,Exploren,,4,yes,3226,-38.246667,144.540077
+OpenStreetMap,n10744578942,Engie Victoria Gardens,,,4,yes,3121,-37.812653,145.010242
+OpenStreetMap,n10744581205,IKEA,IKEA,,4,no,3121,-37.812816,145.010453
+OpenStreetMap,n10744604228,,,,,yes,3029,-37.825238,144.683004
+OpenStreetMap,n10747234585,Engie The Glen,Engie,,,yes,3150,-37.875507,145.164503
+OpenStreetMap,n10770078050,,bp pulse,,2,yes,3941,-38.371497,144.827646
+OpenStreetMap,n10770496461,,,,,yes,3658,-37.20257,145.048933
+OpenStreetMap,n10770515438,,,,,yes,3764,-37.294354,144.952345
+OpenStreetMap,n10778712392,,bp pulse,,4,yes,3678,-36.438472,146.248106
+OpenStreetMap,n10778861141,ChargePoint,ChargePoint,yes,1,no,3064,-37.565088,144.893851
+OpenStreetMap,n10779001859,,EVlink,yes,2,no,3064,-37.530278,144.880548
+OpenStreetMap,n10807822822,Get Electric Charging Station,Get Electric,,,no,3429,-37.581128,144.724349
+OpenStreetMap,n10841728252,,,,,no,3171,-37.942042,145.167922
+OpenStreetMap,n10892673392,,Evie Networks,,2,yes,3730,-36.009858,146.00313
+OpenStreetMap,n10892824559,,Evie Networks,,2,yes,3909,-37.881587,147.972931
+OpenStreetMap,n10909787138,,bp pulse,,,yes,3064,-37.53447,144.898294
+OpenStreetMap,n10923020181,BP Pulse Dandenong North,bp pulse,,2,yes,3175,-37.970769,145.223128
+OpenStreetMap,n10923045686,,,,2,no,3931,-38.220708,145.06121
+OpenStreetMap,n10923134040,,,,,yes,3939,-38.368314,144.90447
+OpenStreetMap,n10923455696,,Exploren,,,yes,3468,-37.182743,143.399522
+OpenStreetMap,n10923467119,,Evie Networks,yes,2,yes,3875,-37.823645,147.62959
+OpenStreetMap,n10923519868,,Evie Networks,,,yes,3260,-38.230306,143.145859
+OpenStreetMap,n10923543492,,Evie Networks,,,yes,3304,-37.922218,141.276263
+OpenStreetMap,n10923549956,,Evie Networks,,2,yes,3300,-37.740441,142.024558
+OpenStreetMap,n10925612987,,Evie Networks,,2,yes,3333,-37.844365,144.07673
+OpenStreetMap,n10925614342,,Evie Networks,,2,yes,3294,-37.64959,142.342789
+OpenStreetMap,n10925614395,,Evie Networks,yes,2,yes,3741,-36.72918,146.962113
+OpenStreetMap,n10925625893,,Evie Networks,,2,yes,3880,-37.919189,147.723018
+OpenStreetMap,n10925645681,,Evie Networks,,2,yes,3608,-36.784243,145.154243
+OpenStreetMap,n10925657911,,Evie Networks,yes,1,yes,3860,-37.967211,146.974805
+OpenStreetMap,n10925696347,,Evie Networks,,,yes,3186,-37.9063,145.003606
+OpenStreetMap,n10927958414,Evie Carrum Downs,Evie Networks,,2,yes,3201,-38.088425,145.182557
+OpenStreetMap,n10931032796,,Exploren,,4,yes,3179,-37.913256,145.218408
+OpenStreetMap,n10931072151,,Jolt,,,yes,3179,-37.898628,145.230469
+OpenStreetMap,n10933923525,,Evie Networks,,,yes,3929,-38.474447,145.018707
+OpenStreetMap,n10938919622,,bp pulse,,,no,3095,-37.703971,145.160396
+OpenStreetMap,n10938996112,,Jolt,,,yes,3156,-37.881819,145.294823
+OpenStreetMap,n10943436950,,Exploren,,2,yes,3199,-38.139885,145.124288
+OpenStreetMap,n10956385611,,Evie Networks,yes,1,yes,3757,-37.510582,145.118398
+OpenStreetMap,n10956647220,,,,,yes,3216,-38.197555,144.321043
+OpenStreetMap,n10977915310,,Evie Networks,,4,yes,3373,-37.428802,143.38301
+OpenStreetMap,n11021093600,,Evie Networks,,2,yes,3393,-36.250636,142.394036
+OpenStreetMap,n11021194892,,Evie Networks,,,yes,3440,-37.423245,144.562471
+OpenStreetMap,n11041250798,Leopold Library Chargefox,Chargefox,,2,no,3224,-38.186232,144.464562
+OpenStreetMap,n11043365400,Tesla Supercharger,Tesla,yes,,yes,3175,-37.985893,145.218728
+OpenStreetMap,n11043399301,Tesla Supercharger,Tesla,yes,4,no,3187,-37.907151,145.011152
+OpenStreetMap,n11043868290,,Evie Networks,,,yes,3435,-37.277568,144.735009
+OpenStreetMap,n11049081033,,,,,no,3934,-38.273092,145.04095
+OpenStreetMap,n11049270181,,Evie Networks,,2,yes,3777,-37.653833,145.5141
+OpenStreetMap,n11049290237,,Chargefox,,2,yes,3775,-37.656863,145.373777
+OpenStreetMap,n11049292149,,Evie Networks,permissive,2,yes,3714,-37.191952,145.711158
+OpenStreetMap,n11049294289,,Evie Networks,,4,yes,3225,-38.267956,144.659058
+OpenStreetMap,n11050379972,,Evie Networks,,,yes,3160,-37.908279,145.353453
+OpenStreetMap,n11055831302,,Chargefox,,,yes,3144,-37.855568,145.029626
+OpenStreetMap,n11073160376,,Chargefox,yes,7,no,3355,-37.535164,143.823738
+OpenStreetMap,n11085593508,Tesla Supercharger,Tesla,yes,20,yes,3350,-37.542981,143.784675
+OpenStreetMap,n11117784408,,Evie Networks,,,yes,3377,-37.28203,142.929698
+OpenStreetMap,n11118158089,,Evie Networks,,,yes,3167,-37.910333,145.086096
+OpenStreetMap,n11137132736,,Evie Networks,,,yes,3078,-37.779459,145.032662
+OpenStreetMap,n11140229945,,Chargefox,yes,4,yes,3030,-37.896509,144.671148
+OpenStreetMap,n11142747612,,bp pulse,,,yes,3134,-37.798563,145.254177
+OpenStreetMap,n11142747613,,AmpCharge,,,yes,3153,-37.823202,145.296287
+OpenStreetMap,n11142763864,,AmpCharge,,,yes,3037,-37.694048,144.755403
+OpenStreetMap,n11158866814,,Evie Networks,,50,no,3931,-38.22421,145.039637
+OpenStreetMap,n11175994294,,Chargefox,,2,yes,3460,-37.309023,144.140311
+OpenStreetMap,n11176002637,,Chargefox,,2,yes,3363,-37.422453,143.894518
+OpenStreetMap,n11184921745,,Evie Networks,,,yes,3047,-37.677037,144.922237
+OpenStreetMap,n11217247140,,Central Victorian Greenhouse Alliance,,,yes,3953,-38.475899,145.944822
+OpenStreetMap,n11217250326,,Central Victorian Greenhouse Alliance,,,yes,3956,-38.577335,146.012814
+OpenStreetMap,n11217255913,,Central Victorian Greenhouse Alliance,,2,yes,3950,-38.432783,145.8256
+OpenStreetMap,n11219920873,Tesla Supercharger,Tesla,yes,,yes,3182,-37.868305,144.980791
+OpenStreetMap,n11221448525,,,,,no,3084,-37.758863,145.068636
+OpenStreetMap,n11221461253,,Bunnings,,,no,3108,-37.786914,145.128144
+OpenStreetMap,n11228046134,,Evie Networks,,2,yes,3444,-37.249036,144.452217
+OpenStreetMap,n11228085088,,Evie Networks,yes,2,yes,3747,-36.3581,146.687011
+OpenStreetMap,n11228098627,,Evie Networks,,,yes,3467,-37.089915,143.474528
+OpenStreetMap,n11234771568,,Evie Networks,,,yes,3820,-38.167482,145.953366
+OpenStreetMap,n11242774690,,Jolt,yes,,yes,3153,-37.841095,145.266635
+OpenStreetMap,n11254805479,,Chargefox,,6,no,3189,-37.93696,145.050254
+OpenStreetMap,n11276547806,,Evie Networks,,2,yes,3672,-36.550665,145.983986
+OpenStreetMap,n11278409135,,Central Victorian Greenhouse Alliance,,4,yes,3550,-36.756932,144.276653
+OpenStreetMap,n11280883851,Tesla Supercharger,Tesla,yes,8,yes,3677,-36.353044,146.326584
+OpenStreetMap,n11334781754,,Chargefox,,2,yes,3280,-38.389048,142.484848
+OpenStreetMap,n11335132177,,AmpCharge,,,yes,3150,-37.900927,145.143638
+OpenStreetMap,n11350711593,,Evie Networks,,,yes,3228,-38.331227,144.324985
+OpenStreetMap,n11363461220,,Evie Networks,,,yes,3195,-38.008366,145.084879
+OpenStreetMap,n11363471775,,Evie Networks,,2,yes,3523,-36.923434,144.709949
+OpenStreetMap,n11363483511,,Evie Networks,,2,no,3284,-38.383703,142.238617
+OpenStreetMap,n11365333103,,Evie Networks,,,yes,3690,-36.121659,146.886597
+OpenStreetMap,n11367720683,,Evie Networks,,2,yes,3380,-37.056864,142.781041
+OpenStreetMap,n11367761844,Corryong Fast Charger,Evie Networks,yes,,yes,3707,-36.195674,147.906305
+OpenStreetMap,n11376091854,,Central Victorian Greenhouse Alliance,,,yes,3959,-38.694283,146.082548
+OpenStreetMap,n11376098457,,Central Victorian Greenhouse Alliance,,,yes,3960,-38.653219,146.200876
+OpenStreetMap,n11377314807,Tesla Supercharger,Tesla,yes,3,yes,3875,-37.824456,147.632675
+OpenStreetMap,n11384855150,,Evie Networks,,,yes,3041,-37.736667,144.892813
+OpenStreetMap,n11395425005,,Evie Networks,,,yes,3331,-38.047309,144.170628
+OpenStreetMap,n11395449317,,Evie Networks,,,yes,3953,-38.477902,145.943628
+OpenStreetMap,n11395749542,Tesla Supercharger,Tesla,yes,12,yes,3380,-37.054539,142.781401
+OpenStreetMap,n11404710581,,Evie Networks,,,yes,3136,-37.79071,145.262237
+OpenStreetMap,n11413716984,,Evie Networks,,2,yes,3950,-38.434509,145.825506
+OpenStreetMap,n11413941452,,Evie Networks,,,yes,3797,-37.780851,145.613261
+OpenStreetMap,n11413950126,,Chargefox,,6,no,3160,-37.910119,145.35424
+OpenStreetMap,n11415799827,,Evie Networks,,,yes,3512,-35.263263,141.182971
+OpenStreetMap,n11430520548,,Evie Networks,,2,yes,3756,-37.413877,144.979186
+OpenStreetMap,n11433579681,Tesla Supercharger,Tesla,,12,yes,3123,-37.845292,145.041935
+OpenStreetMap,n11433584698,Tesla Supercharger,Tesla,,,no,3141,-37.839182,144.99606
+OpenStreetMap,n11434374870,,,,,yes,3045,-37.686614,144.866545
+OpenStreetMap,n11434440056,Tesla Supercharger,Tesla,yes,6,yes,3764,-37.28636,144.947401
+OpenStreetMap,n11455171314,,Exploren,,4,yes,3128,-37.819392,145.120603
+OpenStreetMap,n11465379143,,Evie Networks,,,yes,3233,-38.758251,143.669216
+OpenStreetMap,n11504837499,,Central Victorian Greenhouse Alliance,,,yes,3960,-38.811221,146.204959
+OpenStreetMap,n11504841063,,Central Victorian Greenhouse Alliance,,,yes,3871,-38.400494,146.154871
+OpenStreetMap,n11506870062,,Central Victorian Greenhouse Alliance,,,yes,3629,-36.394603,145.359854
+OpenStreetMap,n11506874164,,Chargefox,,,yes,3616,-36.440347,145.226226
+OpenStreetMap,n11507767364,,Chargefox,yes,4,no,3699,-36.861637,147.277132
+OpenStreetMap,n11526398297,,Jolt,,,yes,3192,-37.95635,145.041549
+OpenStreetMap,n11529283544,,Chargefox,,,no,3977,-38.149678,145.290863
+OpenStreetMap,n11548535146,,Chargefox,yes,2,yes,3550,-36.753332,144.294362
+OpenStreetMap,n11559043538,,AmpCharge,yes,2,yes,3026,-37.805079,144.752046
+OpenStreetMap,n11565614049,,,,,yes,3150,-37.902775,145.163368
+OpenStreetMap,n11566319008,,Chargefox,,,yes,3222,-38.189205,144.554665
+OpenStreetMap,n11572184459,,Tesla,yes,6,no,3747,-36.355073,146.685936
+OpenStreetMap,n11577859205,,Evie Networks,,,yes,3305,-38.34663,141.602791
+OpenStreetMap,n11577888417,,Evie Networks,,,yes,3512,-35.263518,141.183108
+OpenStreetMap,n11578300609,,Chargefox,,,no,3150,-37.875124,145.164827
+OpenStreetMap,n11590215721,,Evie Networks,,,yes,3154,-37.856273,145.315356
+OpenStreetMap,n11590237423,,Evie Networks,,,yes,3250,-38.340794,143.585379
+OpenStreetMap,n11599375156,Engie,Exploren,,,yes,3199,-38.151804,145.134774
+OpenStreetMap,n11648746507,,Evie Networks,,,yes,3011,-37.802362,144.894325
+OpenStreetMap,n11702410958,,AmpCharge,,,yes,3191,-37.94454,145.001682
+OpenStreetMap,n11749050171,Tesla Supercharger,Tesla,yes,4,yes,3500,-34.209865,142.140592
+OpenStreetMap,n11808829441,Engie Charger,Chargefox,,,yes,3977,-38.107942,145.281909
+OpenStreetMap,n11840233273,,Chargefox,,,no,3931,-38.218377,145.039067
+OpenStreetMap,n11840528797,,EVlink,,2,no,3029,-37.834318,144.698823
+OpenStreetMap,n11840562088,,Chargefox,,,yes,3053,-37.806177,144.964089
+OpenStreetMap,n11885672552,,NRMA Electric,,4,no,3527,-36.075157,143.225375
+OpenStreetMap,n11902564607,,Toyota,,,yes,3025,-37.832781,144.82728
+OpenStreetMap,n11902574111,,Toyota,,,yes,3207,-37.826279,144.934953
+OpenStreetMap,n11914867701,,bp pulse,,2,yes,3977,-38.110189,145.264099
+OpenStreetMap,n11918771587,,Exploren,,,yes,3145,-37.884225,145.082897
+OpenStreetMap,n11918796109,,Exploren,,8,yes,3145,-37.887758,145.085418
+OpenStreetMap,n11927231085,,Jolt,,,no,3156,-37.883474,145.275821
+OpenStreetMap,n11927237526,,AmpCharge,,,yes,3178,-37.907299,145.236744
+OpenStreetMap,n11951847302,,Jolt,yes,,yes,3153,-37.841975,145.265506
+OpenStreetMap,n11952706225,,Chargefox,,2,no,3156,-37.868742,145.264251
+OpenStreetMap,n11957053879,,NRMA,,4,yes,3377,-37.285065,142.926386
+OpenStreetMap,n11957141120,,AmpCharge,,,yes,3123,-37.826873,145.05199
+OpenStreetMap,n11957148095,,AmpCharge,,,yes,3082,-37.660047,145.072963
+OpenStreetMap,n11957170644,,Evie Networks,,,yes,3478,-36.615219,143.258456
+OpenStreetMap,n11957604247,,Evie Networks,,,yes,3396,-35.727042,142.364108
+OpenStreetMap,n11963644089,,Evie Networks,,,yes,3181,-37.856135,144.993167
+OpenStreetMap,n11963662376,,Chargefox,,2,no,3356,-37.599214,143.840215
+OpenStreetMap,n11963684075,,Evie Networks,,,yes,3480,-36.371373,142.981696
+OpenStreetMap,n11970924520,Tesla Supercharger,Tesla,yes,6,yes,3061,-37.688974,144.956604
+OpenStreetMap,n11976844222,,Chargefox,,,yes,3029,-37.829188,144.722983
+OpenStreetMap,n11986369056,,Chargefox,,,yes,3006,-37.825332,144.949906
+OpenStreetMap,n12011130955,,Evie Networks,,,yes,3434,-37.345377,144.743905
+OpenStreetMap,n12012090534,,Jolt,,,no,3152,-37.869982,145.23768
+OpenStreetMap,n12012093903,,Chargefox,,12,yes,3145,-37.876106,145.043686
+OpenStreetMap,n12027247963,,AmpCharge,,,no,3241,-38.245915,143.983164
+OpenStreetMap,n12035123226,,Evie Networks,,4,yes,3026,-37.783915,144.772551
+OpenStreetMap,n12035129545,,Chargefox,,,yes,3030,-37.909899,144.613869
+OpenStreetMap,n12040935270,,Evie Networks,,4,yes,3922,-38.450555,145.240338
+OpenStreetMap,n12040972514,,Chargefox,,6,no,3350,-37.528352,143.857618
+OpenStreetMap,n12040983170,Tesla Supercharger,Tesla,,3,yes,3579,-35.732184,143.920067
+OpenStreetMap,n12041064795,,NRMA Parks and Resorts,yes,2,no,3381,-37.12939,142.523818
+OpenStreetMap,n12045207970,,,,,no,3357,-37.649283,143.884148
+OpenStreetMap,n12054200473,,Evie Networks,,,yes,3885,-37.708249,147.834444
+OpenStreetMap,n12072525400,,Evie Networks,,,yes,3216,-38.160725,144.305876
+OpenStreetMap,n12076417655,,NRMA,,,yes,3490,-35.071186,142.320177
+OpenStreetMap,n12076430482,Tesla Supercharger,Tesla,yes,,no,3205,-37.831803,144.961097
+OpenStreetMap,n12078136343,Tesla Supercharger,Tesla,yes,4,yes,3741,-36.727587,146.958156
+OpenStreetMap,n12084097067,,Evie Networks,,4,yes,3049,-37.683937,144.881856
+OpenStreetMap,n12098106390,,Evie Networks,,4,yes,3936,-38.333543,144.965939
+OpenStreetMap,n12099984536,Chargefox Trentham Visitor Information Centre,Chargefox,yes,50,yes,3458,-37.388548,144.325389
+OpenStreetMap,n12099989743,,Chargefox,,,no,3429,-37.580857,144.727181
+OpenStreetMap,n12121937916,,Evie Networks,,,yes,3020,-37.792901,144.789553
+OpenStreetMap,n12141140553,Tesla Supercharger,Tesla,yes,4,yes,3269,-38.618738,142.995357
+OpenStreetMap,n12154622373,,Evie Networks,,,yes,3068,-37.78343,144.983387
+OpenStreetMap,n12183020131,,Evie Networks,,,yes,3844,-38.196903,146.541683
+OpenStreetMap,n12204828994,,,,,no,3763,-37.530135,145.340741
+OpenStreetMap,n12204831925,,,,,no,3763,-37.531494,145.339553
+OpenStreetMap,n12212905787,,Evie Networks,,,yes,3116,-37.761109,145.312117
+OpenStreetMap,n12212952715,,AmpCharge,,2,yes,3173,-37.995325,145.182069
+OpenStreetMap,n12212965861,,AmpCharge,,2,yes,3030,-37.899762,144.66506
+OpenStreetMap,n12229465743,,Evie Networks,,,yes,3175,-38.005434,145.248338
+OpenStreetMap,n12284557087,,Chargefox,,,yes,3660,-37.02805,145.142899
+OpenStreetMap,n12292802183,,Evie Networks,,,yes,3429,-37.581804,144.72904
+OpenStreetMap,n12316528243,Tesla Supercharger,Tesla,yes,4,yes,3844,-38.192426,146.52697
+OpenStreetMap,n12321541520,,Chargefox,,,yes,3996,-38.648985,145.685893
+OpenStreetMap,n12324871668,,Chargefox,customers,4,no,3121,-37.812373,145.011405
+OpenStreetMap,n12330013149,,AmpCharge,,8,yes,3056,-37.776354,144.963888
+OpenStreetMap,n12330039656,,Chargefox,,,no,3145,-37.881926,145.080216
+OpenStreetMap,n12335937418,,bp pulse,,,no,3076,-37.648037,144.994199
+OpenStreetMap,n12360137872,,Jolt,,,yes,3806,-38.059585,145.33789
+OpenStreetMap,n12363563752,,bp pulse,,8,yes,3023,-37.75551,144.741052
+OpenStreetMap,n12385814009,,Chargefox,,1,no,3057,-37.769201,144.974695
+OpenStreetMap,n12385814010,,Chargefox,,1,no,3057,-37.769186,144.974697
+OpenStreetMap,n12412400296,,Jolt,,,no,3193,-37.978967,145.045242
+OpenStreetMap,n12418016612,,Chargefox,,,yes,3058,-37.742395,144.96725
+OpenStreetMap,n12419548569,,Jolt,,,no,3193,-37.975486,145.017484
+OpenStreetMap,n12427684093,Tesla Supercharger,"Tesla, Inc.",yes,6,yes,3167,-37.91561,145.103126
+OpenStreetMap,n12477914114,Station 7675,Chargefox,,,no,3885,-37.500706,148.171568
+OpenStreetMap,n12503301405,,,,,no,3820,-38.166817,145.940561
+OpenStreetMap,n12507942094,,Evie Networks,,,yes,3121,-37.825342,144.998531
+OpenStreetMap,n12507943794,,Chargefox,,,yes,3121,-37.827493,144.990901
+OpenStreetMap,n12508231334,,Chargefox,,,yes,3122,-37.821102,145.034106
+OpenStreetMap,n12508257801,,,,,no,3006,-37.822167,144.968355
+OpenStreetMap,n12508316374,,Chargefox,,,yes,3207,-37.830868,144.929945
+OpenStreetMap,n12557815920,,Chargefox,,2,no,3844,-38.217586,146.474884
+OpenStreetMap,n12564192749,,Chargefox,,,yes,3885,-37.498803,148.172066
+OpenStreetMap,n12564202178,,Central Victorian Greenhouse Alliance,,,yes,3892,-37.558019,149.758261
+OpenStreetMap,n12576932361,,Chargefox,,8,no,3163,-37.895282,145.05138
+OpenStreetMap,n12576954674,,Chargefox,,4,yes,3124,-37.849773,145.095524
+OpenStreetMap,n12576957641,,Chargefox,,4,no,3163,-37.896655,145.070175
+OpenStreetMap,n12583369258,,Chargefox,,,yes,3644,-35.931447,145.661962
+OpenStreetMap,n12596710629,,Chargefox,,,yes,3147,-37.862638,145.077303
+OpenStreetMap,n12616945791,,Exploren,,2,no,3003,-37.800673,144.927545
+OpenStreetMap,n12624294788,,Chargefox,,,yes,3350,-37.567541,143.856731
+OpenStreetMap,n12677775693,,Evie Networks,,,yes,3218,-38.136848,144.348354
+OpenStreetMap,n12685745688,,Chargefox,,4,no,3037,-37.692041,144.748494
+OpenStreetMap,n12706471410,,Evie Networks,,,yes,3011,-37.804554,144.900319
+OpenStreetMap,n12743939234,,Evie Networks,,4,yes,3101,-37.807731,145.03066
+OpenStreetMap,n12747594915,,AmpCharge,,,yes,3171,-37.941215,145.16681
+OpenStreetMap,n12751624243,,Exploren,,1,no,3150,-37.882493,145.164116
+OpenStreetMap,n12751624244,,Exploren,yes,2,yes,3023,-37.757616,144.741006
+OpenStreetMap,n12751635764,,Exploren,,2,no,3460,-37.349169,144.141277
+OpenStreetMap,n12751641414,,Exploren,,,no,3149,-37.874784,145.126963
+OpenStreetMap,n12757240228,,Exploren,,2,yes,3072,-37.747234,145.031768
+OpenStreetMap,n12757254073,,Chargefox,,4,yes,3029,-37.81893,144.720414
+OpenStreetMap,n12771464241,,Chargefox,,2,yes,3858,-37.98032,146.786884
+OpenStreetMap,n12809394435,,NRMA,yes,4,yes,3758,-37.359251,145.026311
+OpenStreetMap,n12818129073,,Evie Networks,,2,yes,3683,-36.149432,146.61049
+OpenStreetMap,n12839464034,Tesla Supercharger,Tesla,yes,6,yes,3810,-38.06058,145.451917
+OpenStreetMap,n12843835382,Tesla Supercharger,Tesla,yes,6,yes,3028,-37.871682,144.774878
+OpenStreetMap,n12849834829,,Evie Networks,,5,yes,3216,-38.2007,144.31267
+OpenStreetMap,n12854389700,,Evie Networks,,4,yes,3075,-37.673676,145.015774
+OpenStreetMap,n12869684252,,Chargefox,,,yes,3984,-38.407033,145.529931
+OpenStreetMap,n12869724886,,Chargefox,,4,yes,3103,-37.812329,145.083532
+OpenStreetMap,n12869788102,,Chargefox,,,yes,3996,-38.634688,145.728991
+OpenStreetMap,n12872507191,,NRMA,,4,yes,3515,-36.734553,144.133423
+OpenStreetMap,n12876393097,,Chargefox,,2,yes,3925,-38.515015,145.348594
+OpenStreetMap,n12885302056,,Exploren,,2,yes,3171,-37.931901,145.152748
+OpenStreetMap,n12885984005,,Evie Networks,,,yes,3550,-36.76352,144.279593
+OpenStreetMap,n12888558474,Ampcharge Karingal,AmpCharge,,8,yes,3199,-38.15146,145.166004
+OpenStreetMap,n12894174459,Tesla Supercharger,Tesla,,4,yes,3418,-36.332681,141.651474
+OpenStreetMap,n12901220543,,Jolt,,,yes,3152,-37.858847,145.240934
+OpenStreetMap,n12901334847,,Exploren,,,no,3723,-37.301841,146.137813
+OpenStreetMap,n12911706578,,Exploren,,2,yes,3128,-37.836119,145.132911
+OpenStreetMap,n12911967581,,AmpCharge,,6,yes,3039,-37.764362,144.921963
+OpenStreetMap,n12917259414,,Shell Recharge,,,yes,3214,-38.075381,144.370235
+OpenStreetMap,n12926719590,Tesla Supercharger,Tesla,yes,8,yes,3067,-37.809178,144.995722
+OpenStreetMap,n12963725087,,AmpCharge,,6,yes,3216,-38.199156,144.316944
+OpenStreetMap,n12972107861,,Chargefox,,1,yes,3840,-38.23981,146.421185
+OpenStreetMap,n12975706528,,Exploren,,3,no,3450,-37.067871,144.221924
+OpenStreetMap,n12984441959,,EVX,,1,no,3147,-37.864824,145.092714
+OpenStreetMap,n12984611567,,Chargefox,,2,yes,3862,-37.964941,147.079665
+OpenStreetMap,n12995456090,,Evie Networks,,2,yes,3685,-36.054515,146.458651
+OpenStreetMap,n13000106968,,Exploren,,1,no,3820,-38.167363,145.951462
+OpenStreetMap,n13008554843,Tesla Supercharger,Tesla,yes,6,yes,3173,-37.992458,145.14469
+OpenStreetMap,n13016349586,,Exploren,,2,yes,3749,-36.314017,146.838482
+OpenStreetMap,n13021841377,,Chargefox,,2,yes,3939,-38.462221,144.892767
+OpenStreetMap,n13030539057,,Chargefox,,2,yes,3147,-37.86603,145.093269
+OpenStreetMap,n13036171899,,Jolt,,,yes,3073,-37.718372,144.993644
+OpenStreetMap,n13036257103,,Evie Networks,,4,yes,3058,-37.729474,144.98356
+OpenStreetMap,n13036262406,,Jolt,,,yes,3073,-37.714933,144.989528
+OpenStreetMap,n13049491662,,Chargefox,,,no,3021,-37.749232,144.830255
+OpenStreetMap,n13064427537,,Jolt,,,yes,3155,-37.862397,145.285241
+OpenStreetMap,n13082819615,,Chargefox,,2,no,3030,-37.89617,144.747431
+OpenStreetMap,n13085685671,,Exploren,,2,no,3805,-38.024472,145.310035
+OpenStreetMap,n13085686612,,Exploren,,2,no,3977,-38.123397,145.310238
+OpenStreetMap,n13086122533,,Chargefox,,4,yes,3047,-37.679358,144.921237
+OpenStreetMap,n13091025670,,Exploren,,1,no,3195,-38.000898,145.141457
+OpenStreetMap,n13095440712,,,,,no,3131,-37.823876,145.1668
+OpenStreetMap,n13097346903,,Chargefox,,4,yes,3163,-37.888636,145.041146
+OpenStreetMap,n13099797887,,Exploren,,3,yes,3083,-37.681209,145.070182
+OpenStreetMap,n13120595472,,Jolt,,1,yes,3145,-37.874559,145.039769
+OpenStreetMap,n13135963162,,,,,no,3284,-38.388104,142.23282
+OpenStreetMap,n13160907471,,Evie Networks,,4,yes,3109,-37.761682,145.16834
+OpenStreetMap,n13168591366,,,,,yes,3678,-36.443759,146.382642
+OpenStreetMap,n13185178556,,Exploren,,2,no,3842,-38.310572,146.424666
+OpenStreetMap,n13192274780,,Exploren,,2,yes,3978,-38.094489,145.36277
+OpenStreetMap,n13199970477,Monash University E-bike / E-scooter Charging Station,Monash University,,10,no,3168,-37.908301,145.131968
+OpenStreetMap,n13208299158,,,,,no,3719,-37.100714,145.616807
+OpenStreetMap,n13208610146,Tesla Destination Charger,Tesla,yes,2,no,3850,-38.109724,147.067674
+OpenStreetMap,n13227064498,,Chargefox,,,no,3056,-37.756479,144.964416
+OpenStreetMap,n13227076107,,AmpCharge,,4,yes,3175,-37.974606,145.203449
+OpenStreetMap,n13227235907,Evie Charging Station,Evie Networks,yes,,no,3850,-38.112225,147.063365
+OpenStreetMap,n13229732681,Chargefox Charging Station,Chargefox,yes,,no,3850,-38.101844,147.065615
+OpenStreetMap,n13249625699,Tesla Supercharger,Tesla,yes,6,yes,3722,-37.060464,146.098329
+OpenStreetMap,n13249673589,,Evie Networks,,2,yes,3722,-37.050889,146.086725
+OpenStreetMap,n13251230835,,Evie Networks,,,no,3068,-37.783396,144.983393
+OpenStreetMap,n13269454090,Tesla Supercharger,Tesla,,6,yes,3219,-38.170587,144.392418
+OpenStreetMap,n13284029090,,NRMA,,4,yes,3630,-36.377382,145.401994
+OpenStreetMap,n13312149786,,Chargefox,,3,no,3978,-38.117677,145.345543
+OpenStreetMap,n13312838611,,AmpCharge,,2,yes,3192,-37.96493,145.05553
+OpenStreetMap,n13321564109,,AmpCharge,,6,yes,3024,-37.895907,144.599896
+OpenStreetMap,n13337175293,,Evie Networks,,2,yes,3031,-37.785831,144.938201
+OpenStreetMap,n13354129546,,Exploren,,4,yes,3806,-38.045159,145.345369
+OpenStreetMap,n13361133930,Wireless Charger,,,,no,3269,-38.620116,142.993639
+OpenStreetMap,n13376911582,,Chargefox,,8,yes,3084,-37.743244,145.067157
+OpenStreetMap,n13377204329,Tesla Supercharger,Tesla,yes,10,yes,3419,-36.377263,141.23692
+OpenStreetMap,n13427763705,,,,,no,3222,-38.195992,144.615866
+OpenStreetMap,n13437473359,,Origin 360,,12,yes,3228,-38.323487,144.317735
+OpenStreetMap,n13442139297,,Chargefox,,1,no,3888,-37.070128,148.591119
+OpenStreetMap,n13594177652,,,,2,yes,3068,-37.788931,144.993473
+OpenStreetMap,n13657147557,,Chargefox,,4,yes,3723,-37.139407,146.455201
+OpenStreetMap,n13657294332,Tesla Supercharger,Tesla,yes,4,yes,3019,-37.778785,144.851899
+OpenStreetMap,n13670301718,,AmpCharge,,4,yes,3194,-37.981578,145.06571
+OpenStreetMap,n13706891641,Woolworths,Chargefox,,4,yes,3175,-37.974987,145.204316
+OpenStreetMap,n13713325748,,Chargefox,,,no,3922,-38.505463,145.148406
+OpenStreetMap,n13719858343,,Exploren,,2,yes,3166,-37.901189,145.089904
+OpenStreetMap,n13719987307,CitiPower,CitiPower,,2,no,3123,-37.843332,145.046552
+OpenStreetMap,n13733669307,,Chargefox,,2,yes,3064,-37.619639,144.928139
+OpenStreetMap,n13809787896,,Exploren,,2,yes,3046,-37.699046,144.953608
+OpenStreetMap,n13809814298,,Jolt,,,no,3190,-37.948546,145.041041
+OpenStreetMap,n13829651260,,Exploren,,2,yes,3064,-37.544033,144.891171
+OpenStreetMap,n13843189433,,NRMA,,4,yes,3250,-38.340666,143.588638
+OpenStreetMap,n13885900169,,AmpCharge,,8,yes,3038,-37.702253,144.777273
+OpenStreetMap,n13900142319,,Evie Networks,,2,yes,3078,-37.783539,145.026672
+OpenStreetMap,n13930070734,,Evie Networks,,6,yes,3124,-37.833261,145.076961
+OpenStreetMap,n13946456304,,AmpCharge,,8,yes,3031,-37.78214,144.916008
+OpenStreetMap,n13951277981,Tesla Supercharger,Tesla,,6,yes,3756,-37.412663,144.980773
+OpenStreetMap,n13966435678,,AmpCharge,,8,yes,3030,-37.88317,144.736999
+OpenStreetMap,n13991313648,,Chargefox,,4,yes,3978,-38.10347,145.331421
+OpenStreetMap,n14002243915,,Exploren,yes,2,no,3150,-37.881422,145.162794
+OpenStreetMap,n14005851360,,Chargefox,,2,no,3241,-38.240367,143.991139
+OpenStreetMap,n14017533661,,RACV;City of Yarra,yes,2,no,3067,-37.797705,144.99773
+OpenStreetMap,n14029832296,,Evie Networks,,4,yes,3131,-37.835062,145.164266
+OpenStreetMap,n14060308403,,Chargefox,,4,yes,3175,-37.990311,145.198237
+OpenStreetMap,n14072125996,,Evie Networks,,4,yes,3205,-37.834896,144.962107
+OpenStreetMap,n14079463990,,AmpCharge,,6,yes,3134,-37.813876,145.230255
+OpenStreetMap,n14086513267,,Chargefox,,1,yes,3147,-37.863064,145.086176
+OpenStreetMap,n14096025501,,,,,no,3624,-36.398971,144.979012
+OpenStreetMap,n14104651646,,Hobsons Bay City Council,,,no,3028,-37.865337,144.769231
+OpenStreetMap,n14161497954,Tesla Destination Charger,Tesla,,,no,3850,-38.110439,147.0678
+OpenStreetMap,n14161651486,,NRMA,,4,yes,3909,-37.880523,147.985993
+OpenStreetMap,n14161651487,,Central Victorian Greenhouse Alliance,,2,yes,3909,-37.880478,147.985823
+OpenStreetMap,n14167808591,,Evie Networks,,4,yes,3978,-38.12533,145.371801
+OpenStreetMap,n14184623485,Melbourne Airport Charging Hub,bp pulse,,24,yes,3045,-37.682725,144.862929
+OpenStreetMap,n14232837587,,Chargefox,,1,no,3533,-35.50383,142.85192
+OpenStreetMap,n14232837594,,Exploren,,1,no,3533,-35.513493,142.856547
+OpenStreetMap,n14233824768,,CitiPower;Powercor,yes,1,no,3068,-37.79376,144.996224
+OpenStreetMap,n14288493437,,Jolt,,,no,3032,-37.777208,144.929388
+OpenStreetMap,n14295765345,,Chargefox,,2,yes,3029,-37.747259,144.702693
+OpenStreetMap,n14302677926,,Tesla,,8,yes,3840,-38.239614,146.398805
+OpenStreetMap,n14311852775,,Tesla,,7,yes,3860,-37.967326,146.974993
+OpenStreetMap,n14312345027,,NRMA,,4,yes,3677,-36.358127,146.316525
+OpenStreetMap,n14313948398,,AmpCharge,,6,yes,3151,-37.850082,145.134225
+OpenStreetMap,n14319850346,,Everty,yes,2,no,3189,-37.936761,145.043254
+OpenStreetMap,n14322681132,,Powercor;CitiPower,yes,,no,3065,-37.80214,144.980187
+OpenStreetMap,n14335073001,,Jolt,,,no,3193,-37.972042,145.050189
+OpenStreetMap,w1258973419,,EVlink,unknown,,no,3067,-37.803634,144.993715
+OpenStreetMap,w1317548657,,,customers,2,no,3016,-37.863059,144.904622
+OpenStreetMap,w1429895170,,Evie Networks,yes,4,yes,3095,-37.714778,145.150516
+OpenStreetMap,w1569294648,Chargefox Charging Station,Chargefox,customers,1,no,3060,-37.702493,144.969508
+OpenStreetMap,a2517946838,,EVlink,unknown,,no,3067,-37.803634,144.993715
+OpenStreetMap,a2635097314,,,customers,2,no,3016,-37.863059,144.904622
+OpenStreetMap,a2859790340,,Evie Networks,yes,4,yes,3095,-37.714778,145.150515
+OpenStreetMap,a2874165244,,,,,no,3719,-37.100805,145.616908
+OpenStreetMap,a3138589296,Chargefox Charging Station,Chargefox,customers,1,no,3060,-37.702493,144.969508
+Victorian Government,,Barnawartha North,Chargefox,yes,4,yes,3691,-36.06928,146.726017
+Victorian Government,,Glen Waverley,City of Monash,yes,1,no,3150,-37.878586,145.162473
+Victorian Government,,Anglesea,Surf Coast Shire Council,yes,1,no,3230,-38.409774,144.184861
+Victorian Government,,Mansfield,Mansfield Apartments,yes,2,no,3722,-37.051346,146.089668
+Victorian Government,,,,yes,,no,3862,-37.41509,147.052901
+Victorian Government,,,,yes,,no,3885,-36.988911,148.022712
+Victorian Government,,,,yes,,no,3862,-37.372895,147.009926
+Victorian Government,,Cobram,Moira Shire Council,yes,1,yes,3644,-35.920297,145.644349
+Victorian Government,,Moorabbin,Morris Moor Pty Ltd,yes,3,no,3189,-37.941258,145.060446
+Victorian Government,,KILLARNEY ,Basalt Wines,yes,1,yes,3283,-38.339506,142.327517
+Victorian Government,,Werribee,Wyndham City Council,yes,2,no,3030,-37.901767,144.662362
+Victorian Government,,Portsea,Portsea Hotel,yes,1,yes,3944,-38.319563,144.714617
+Victorian Government,,Hepburn Springs,Chargefox,yes,1,yes,3461,-37.311352,144.142692
+Victorian Government,,Tabilk,Tahbilk Winery,yes,2,no,3608,-36.827175,145.086375
+Victorian Government,,Hamilton,Evie Networks,yes,1,yes,3300,-37.742503,142.020573
+Victorian Government,,Mildura,Evie Networks,yes,1,yes,3500,-34.183593,142.158452
+Victorian Government,,Rosanna,Banyule City Council,yes,1,yes,3084,-37.742522,145.064388
+Victorian Government,,Cranbourne East,INTELLIHUB AUSTRALIA Pty Ltd,yes,1,no,3977,-38.111762,145.294761
+Victorian Government,,Preston,INTELLIHUB AUSTRALIA Pty Ltd,yes,1,no,3072,-37.746026,145.008211
+Victorian Government,,Albert Park,INTELLIHUB AUSTRALIA Pty Ltd,yes,2,no,3206,-37.844604,144.96197
+Victorian Government,,Wonthaggi,Bass Coast Shire Council,yes,1,yes,3995,-38.603643,145.593654
+Victorian Government,,Yackandandah Sports Park,Totally Renewable Yackandandah ,yes,1,no,3749,-36.317291,146.836298
+Victorian Government,,Aireys Inlet,Surf Coast Shire Council,yes,1,yes,3231,-38.456062,144.10833
+Victorian Government,,Templestowe Village,Evie Networks,yes,4,yes,3106,-37.757423,145.13017

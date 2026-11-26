@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "ea8d604f123c054241a9",
+  "position": {
+    "x": 40,
+    "y": 1020,
+    "z": 99,
+    "height": 48,
+    "width": 1840,
+    "tabOrder": 99
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Department of Transport and Planning vehicle registrations (fuel type E, class 2, Q2 2023 to Q3 2026) and DEECA Government Funded Public EV Chargers, CC BY 4.0. Charging sites (c) OpenStreetMap contributors, ODbL. ABS postal areas, CC BY 4.0. Most EVs charge at home; sites, not plugs. Made with Plotlay (getplotlay.com).",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#5b6573",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
